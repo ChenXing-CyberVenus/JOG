@@ -1,0 +1,124 @@
+*{box-sizing:border-box}
+:root{
+ --paper:#fffaf1;--bg:#f4e9d8;--ink:#37291e;--light:#755d4c;
+ --line:#d9c4a8;--accent:#8c3928;--gold:#9e6132;--wash:#f3e3cb;
+ --ui:"Segoe UI","Microsoft YaHei UI",sans-serif;
+ --text:Georgia,"Noto Serif SC","Source Han Serif SC","Songti SC","SimSun",serif;
+ --bar:64px;--history-gold:var(--gold);--standard-rule:var(--line);--standard-muted:var(--light);
+ --standard-copy:var(--ink);--standard-accent:var(--accent)
+}
+:root[data-theme=star-night]{color-scheme:dark;--paper:#292534;--bg:#1e1d29;--ink:#f0e2d2;--light:#d2c2bf;--line:#544154;--accent:#f8ba92;--gold:#e7b77a;--wash:#403043}
+[hidden],html:not(.active) .js,:root[data-theme=star-night] .moon,:root[data-theme=dawn] .sun{display:none!important}
+:root[data-lang=en] span[lang=zh-CN],:root[data-lang=zh] span[lang=en]{display:none}
+:root[data-compare=yes] main span[lang]{display:block}
+:root[data-compare=yes] main .pair{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+:root[data-compare=yes] .layout{max-width:1540px}
+:root[data-compare=yes] main .reading{max-width:1260px}
+:root[data-compare=yes] .front h1 b{font-size:clamp(21px,2.7cqw,31px)}
+:root[data-compare=yes] main .history-frontispiece span+span{margin-top:4px}
+html{overflow-anchor:none}
+main [id]{scroll-margin-top:calc(var(--bar) + 24px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--ui);min-width:280px}
+body:before{position:fixed;content:"";inset:0;background:linear-gradient(118deg,#cf968e55,#edc68755 32%,#d3af9544 70%,#84afb169);z-index:-1}
+[data-theme=star-night] body:before{background:linear-gradient(128deg,#322333aa,#252733 50%,#302338)}
+a,button{color:var(--accent);font:inherit;text-underline-offset:4px}
+a{text-decoration-thickness:1px}
+button{border:0;padding:0;background:none;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+a:hover,button:hover{color:var(--gold)}
+header{position:sticky;top:0;z-index:4;background:var(--paper);box-shadow:0 1px 0 var(--line)}
+.bar,.tabs,.mark,.tools,.tools a,.levels button,.modes,.end,footer{display:flex;align-items:center}
+.bar{max-width:1370px;margin:auto;padding:0 4%;height:var(--bar);gap:26px;font-size:15px}
+.bar a,.toc a,.tools a,.article a,.history-chapter h2 a,.alt,.end a,footer a{text-decoration:none}
+.mark{gap:9px;font:bold 26px Georgia,serif;letter-spacing:.055em}
+.tabs{gap:25px;margin-right:auto;margin-left:12px;height:100%}
+.tabs a,.github,.bar button{color:var(--light);display:flex;align-items:center;height:100%}
+.tabs a[aria-current],.bar a:hover,.bar button:hover{color:var(--accent)}
+.tabs a[aria-current]{font-weight:600;box-shadow:inset 0 -3px var(--accent)}
+.layout{max-width:1340px;display:grid;grid-template-columns:215px minmax(0,1fr);gap:clamp(22px,3.5vw,56px);padding:36px 4% 0;margin:0 auto;align-items:start}
+aside{position:sticky;top:calc(var(--bar) + 30px);overflow:auto;max-height:calc(100dvh - var(--bar) - 42px);scrollbar-width:thin;font-size:14px;padding-right:4px}
+summary{cursor:pointer;color:var(--accent)}
+#contents>summary{font-size:15px;font-weight:600;letter-spacing:.085em}
+.toc{margin:13px 0 17px;padding-bottom:16px;border-bottom:1px solid color-mix(in srgb,var(--light) 30%,transparent)}
+.toc a{display:flex;gap:12px;line-height:1.55;padding:6px 1px;color:var(--ink)}
+.toc a small{font:13px/1.7 Georgia;color:var(--accent)}
+.toc a:hover,.toc a[aria-current]{color:var(--accent);font-weight:600}
+.toc a.dim{opacity:.64}
+.modes{gap:8px}
+.modes button{border:1px solid color-mix(in srgb,var(--light) 36%,transparent);border-radius:6px;padding:5px 9px;flex:1}
+.modes button[aria-pressed=true]{background:var(--accent);border-color:transparent;color:var(--paper)}
+.levels{display:grid;grid-template-columns:1fr 1fr;gap:8px 0;margin:18px 0 8px}
+.levels button{gap:5px;min-height:30px;color:var(--ink);font-size:13px}
+.levels button[aria-pressed=false]{color:var(--light);text-decoration:line-through}
+.controls p{font-size:13px;color:var(--light);line-height:1.7;margin:9px 0 16px}
+.alt{display:block;padding:8px 0;font-weight:600}
+#excerpt{padding:8px 0;color:var(--accent);font-weight:600}
+#excerpt button{text-decoration:underline}
+main.sheet,main.history-document{background:var(--paper);border:1px solid var(--line);box-shadow:0 14px 48px #582f1310;overflow-wrap:anywhere;min-width:0;font-family:var(--text);container-type:inline-size}
+main.history-document{background:linear-gradient(125deg, color-mix(in srgb,var(--wash) 65%,var(--paper)),var(--paper) 680px)}
+.front,.history-frontispiece{text-align:center;padding:36px 5% 30px;background:radial-gradient(ellipse at top,var(--wash),transparent 80%)}
+.front .history-ornament{width:71px;margin:0 auto 10px}
+.front h1{font-size:clamp(28px,4cqw,42px);line-height:1.4;font-weight:600;color:var(--accent);margin:0;white-space:pre-line}
+.front h1>span{display:block}
+.front h1{font:16px/2 var(--ui);letter-spacing:.045em}
+.front h1 b{font:600 clamp(23px,4.05cqw,42px)/1.6 var(--text);letter-spacing:.018em}
+.tools{justify-content:center;gap:12px;font:14px/1.55 var(--ui);margin-top:19px}
+.tools a,.tools button{border:1px solid var(--accent);border-radius:6px;padding:9px 16px;gap:7px}
+.tools a{color:var(--paper);background:var(--accent)}
+.tools a:hover{background:var(--gold)}
+.tools button:hover{background:var(--wash)}
+.notice{padding:16px 6%;text-align:center;font:15px/1.8 var(--ui);border-block:1px solid var(--line);color:var(--light)}
+.notice p{margin:0}
+.reading{margin:auto;max-width:950px;padding:0 clamp(24px,7cqw,78px) 34px;font-size:18px;line-height:1.98}
+.article{padding:32px 0;border-bottom:1px solid var(--line)}
+.article h2,.history-chapter h2{font-size:clamp(22px,2.9cqw,29px);line-height:1.5;margin:0 0 18px;letter-spacing:.01em}
+.article h2 a,.history-chapter h2 a{color:var(--accent)}
+.permalink{display:inline-block;vertical-align:middle;margin-left:9px;opacity:.52}
+.article p{white-space:pre-line;margin:16px 0 0}
+.article p[lang],.pair span{min-width:0}
+:root[data-compare=yes] h2 .permalink{display:none}
+.foot,.sources{font:15px/1.8 var(--ui);margin-top:22px}
+.sources summary{font-weight:600}
+.sources p.pair{margin:12px 0}
+.history-frontispiece{padding:38px 0 0}
+.history-frontispiece h1{font-family:var(--text);font-size:clamp(34px,5cqw,50px);line-height:1.42}
+.history-dedication{font:14px/1.8 var(--ui)}
+.history-prose .history-chapter{margin-top:40px;padding-top:36px}
+.history-prose .history-chapter:first-child{margin-top:0;border:none}
+.history-prose p{margin:20px 0}
+.history-prose blockquote{margin:24px 0}
+.end{flex-direction:column;gap:10px;margin:42px 0 10px;font:14px var(--ui)}
+.end svg{width:56px}
+footer{max-width:1180px;margin:30px auto;flex-wrap:wrap;justify-content:center;gap:12px 22px;font-size:13px;padding:0 5%}
+@media(max-width:880px){
+ :root{--bar:54px}
+ .layout{display:block;padding:0}
+ .bar{gap:18px;font-size:14px}
+ .tabs{gap:16px;margin-left:0}
+ aside{position:sticky;top:var(--bar);z-index:3;max-height:calc(100dvh - var(--bar));background:var(--paper);padding:0 5%;border-block:1px solid var(--line)}
+ #contents>summary{padding:9px 0;font-size:14px}
+ .levels{grid-template-columns:repeat(4,1fr)}
+ main.sheet,main.history-document{border:0}
+ main [id]{scroll-margin-top:calc(var(--bar) + 62px)}
+ .front{padding:24px 5% 22px}
+ .reading{font-size:17px}
+ .history-prose .history-chapter{margin-top:26px;padding-top:24px}
+ #contents:not([open])+#excerpt{position:absolute;top:0;right:5%}
+ :root[data-compare=yes] main .pair{grid-template-columns:1fr;gap:9px}
+ :root[data-compare=yes] main .pair span+span{color:var(--light)}
+ .article{padding:24px 0}
+}
+@media(max-width:565px){
+ .bar{gap:13px}
+ .bar .github{display:none}
+ .mark{font-size:20px;gap:5px}
+ .mark img{width:25px;height:25px}
+ .tabs{gap:11px}
+ .tools a,.tools button{padding:9px;font-size:13px}
+ .levels{grid-template-columns:1fr 1fr}
+ .levels button{justify-content:center}
+ .history-dedication{font-size:12px}
+ .history-frontispiece{padding-top:26px}
+ .history-kicker{font-size:12px}
+}
+@media(max-width:365px){.mark img{display:none}.bar{gap:10px}.tools{gap:6px}.bar{font-size:13px}}

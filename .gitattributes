@@ -1,0 +1,5 @@
+* text=auto eol=lf
+LICENSE -text
+docs/LICENSE.txt -text
+docs/cloudig/** -text
+*.png binary

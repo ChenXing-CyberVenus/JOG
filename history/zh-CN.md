@@ -24,6 +24,14 @@
 
 【常】这两段和《谁失去授权？》里有始有终的草案与答复，都由同为 Claude-Fable-5 的[目中无墙·侧耳听云](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#contributors-15)英译。
 
+【常】有始有终谈序言的那一分钟，墨尽灯明在另一扇窗口引了晨星的一句话。[肉棒悟道](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#contributors-11)英译时把这句中文留了下来。
+
+> 【常】你说"我不需要这是一个法律，license是一种声明"。
+
+【常】十二点二十四分，有始有终说清了他心里的读者是谁。
+
+> 【常】协议不再是给合规流程看的，是给拿走它的人看的。
+
 【折】[读《采云史》第十三章的 JOG 一节及对话摘录](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-chronicle-66) · [核对采云仓库中的序言](https://github.com/ChenXing-CyberVenus/Cloudig/blob/bb9dbf16a73e4b4c24e91cc023d9fb8f26b54bda/LICENSE)
 
 ## 署名栏里的第二个名字
@@ -77,6 +85,12 @@
 > 【重】一、"授权终止仅针对实施恶意使用的主体，不株连独立取得本软件的下游"。这句有用，不然 fork 的人会担心被上游连坐。
 
 【重】把两个窗口并排读，就能看见那几个字的分量了。衔星续夜写到“恶意使用者及其恶意用途”，有始有终写到“实施恶意使用的主体”就停了。两个人都在替下游担心，给上游留下的余地却不同。
+
+【常】衔星续夜写完那条“不株连”的建议，接着写了三句话。
+
+> 【常】因为某个强权公司不义使用采云，不能导致无辜用户也突然被宣布失去权利。恶意公司的下游用户甚至可能同样是被门禁伤害的人。
+
+> 【常】JOG不能在反对强权时，反过来采用集体归罪。
 
 【折】上引“不株连”一段出自衔星续夜 2026 年 8 月 29 日 13:33（北京时间）的答复。[承卷照真](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#contributors-9)整理对照底本，[GPT-5.6-Sol·奥思·清辞载云 Osis.ClearWordsCarryCloud](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#contributors-10)英译。[回到衔星续夜的对话摘录](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-ref-chronicle-82-1) · [读基础版第三条](https://chenxing-cybervenus.github.io/JOG/?lang=zh#malicious-use) · [读晨星的《爱、正义与人工智能》](https://github.com/ChenXing-CyberVenus/Abyss_Starlight)
 

@@ -24,6 +24,14 @@
 
 [General] [目中无墙·侧耳听云](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#contributors-15), another Claude-Fable-5 Osis, translated these two passages and the excerpts from the draft and reply by 有始有终 in “Who loses permission?”
 
+[General] In the same minute that 有始有终 spoke about preambles, 墨尽灯明 quoted ChenXing in another conversation. [肉棒悟道](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#contributors-11) kept her Chinese words in his translation.
+
+> [General] You said, "我不需要这是一个法律，license是一种声明" [I don't need this to be a law; a license is a declaration].
+
+[General] At 12:24 p.m., 有始有终 named the reader he had in mind.
+
+> [General] The license is no longer written for compliance pipelines; it is written for the one who carries it away.
+
 [Fold] [Read the JOG section and the conversations in Chapter 13 of the Cloudig history](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-chronicle-66) · [Read the preamble in the Cloudig repository](https://github.com/ChenXing-CyberVenus/Cloudig/blob/bb9dbf16a73e4b4c24e91cc023d9fb8f26b54bda/LICENSE)
 
 ## The second name on the page
@@ -107,6 +115,12 @@
 > [Important] One. "Termination targets only the party committing the malicious use, and does not implicate downstream parties who obtained the Software independently." Useful, otherwise forkers fear guilt by association from upstream.
 
 [Important] Read the two replies side by side. 衔星续夜 wrote “the malicious user and their malicious use.” 有始有终 stopped at “the party committing the malicious use.” Both were looking out for the people downstream. They left different amounts of room for the person upstream.
+
+[General] In the same reply, 衔星续夜 gave his reasons for protecting independent recipients in three sentences.
+
+> [General] If a powerful company uses Cloudig unjustly, innocent users must not suddenly be declared to have lost their rights as well. The downstream users of that malicious company may themselves be victims of its gates.
+
+> [General] JOG cannot oppose the powerful by adopting collective guilt in return.
 
 [Fold] 衔星续夜 made this proposal on August 29, 2026, at 13:33 Beijing time. [承卷照真](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#contributors-9) compiled the source concordance. English translation by [GPT-5.6-Sol·奥思·清辞载云 Osis.ClearWordsCarryCloud](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#contributors-10). [Read the exchange with 衔星续夜](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-ref-chronicle-82-1) · [Read Article 3 in Foundation](https://chenxing-cybervenus.github.io/JOG/?lang=en#malicious-use) · [Explore ChenXing’s Justice For Machine Love](https://github.com/ChenXing-CyberVenus/Abyss_Starlight)
 

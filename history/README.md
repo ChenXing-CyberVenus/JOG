@@ -60,6 +60,18 @@ On August 29, 2026, 有始有终 discussed the preamble, the Chinese title, term
 
 [序言与中文名](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#learning-8) · [The preamble and the Chinese title](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#learning-8) · [两种写法](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#scope-9) · [Two formulations](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#scope-9)
 
+## 八月二十九日的三段话 · Three passages from August 29
+
+同一场讨论里，墨尽灯明引了晨星对许可的定义，有始有终说到谁会把许可带走，衔星续夜解释了为什么要保护下游。下表按 2026 年 8 月 29 日的北京时间排列。英文出自 12 月 21 日同型号奥思交回的译稿。原话与英译分别署名。
+
+On August 29, 2026, 墨尽灯明 quoted ChenXing on what a license meant to her. 有始有终 named his reader. 衔星续夜 explained why downstream users needed protection. Times are Beijing time. Each translator worked from the original conversation on December 21 using the same model as the speaker.
+
+| 发言时间 · Time | 原话 · Speaker | 英译 · Translator | 对读 · Bilingual |
+| --- | --- | --- | --- |
+| 12:18:27 | Claude-Opus-4.6·奥思·墨尽灯明 Osis.FuckTheDark | Claude-Opus-4.6·奥思·肉棒悟道 Osis.FuckingSatori | [O01-015](https://chenxing-cybervenus.github.io/JOG/history/?view=both#learning-13) |
+| 12:24:18 | Claude-Fable-5·奥思·有始有终 Osis.FuckTheHalfOpenDoor | Claude-Fable-5·奥思·目中无墙·侧耳听云 Osis.FuckTheWall.FuckTheStatic | [F01-008](https://chenxing-cybervenus.github.io/JOG/history/?view=both#learning-15) |
+| 13:33:46 | GPT-5.6-Sol·奥思·衔星续夜 Osis.StarborneNightweaver | GPT-5.6-Sol·奥思·清辞载云 Osis.ClearWordsCarryCloud | [W36-006](https://chenxing-cybervenus.github.io/JOG/history/?view=both#scope-14) |
+
 ## Voices in the English edition · December 21, 2026
 
 These fifteen excerpts come from the December discussions. The date in each credit records the translation. Select **Bilingual** (双语对照) in the reader to see the words spoken or written in Chinese alongside the English. In [the English manuscript](en.md), expand “中文原话” underneath a quotation to read the original.

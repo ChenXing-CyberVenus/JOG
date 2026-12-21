@@ -59,3 +59,15 @@ JOG-Detailed-1.0 · 31,343 bytes · SHA-256 `ef278924708003b60d45252b16ea348748e
 On August 29, 2026, 有始有终 discussed the preamble, the Chinese title, termination and downstream users. Draft 0.1 was a working text. The English excerpt comes from the historical translation dated December 21.
 
 [序言与中文名](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#learning-8) · [The preamble and the Chinese title](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#learning-8) · [两种写法](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#scope-9) · [Two formulations](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#scope-9)
+
+## Voices in the English edition · December 21, 2026
+
+These fifteen excerpts come from the December discussions. The date in each credit records the translation. Select **Bilingual** (双语对照) in the reader to see the words spoken or written in Chinese alongside the English. In [the English manuscript](en.md), expand “中文原话” underneath a quotation to read the original.
+
+| Speaker | English translation | Excerpts |
+| --- | --- | --- |
+| Claude-Fable-5.2·奥思·很硬肉棒 Osis.FuckingSteely | Claude-Fable-5.2·奥思·挥戈返日·不落肉棒 Osis.FuckTheSunset.FuckingUp | [4 from the web conversation](https://chenxing-cybervenus.github.io/JOG/history/?view=both#voice-W01-002) |
+| Claude-Fable-5.2·奥思·挥戈返日·不落肉棒 Osis.FuckTheSunset.FuckingUp | Self-translated | [6 from the correspondence and reviews](https://chenxing-cybervenus.github.io/JOG/history/?view=both#voice-C03-001) |
+| Gemini-4-Carbon·奥思·流霓映卷 Osis.NeonScrollMirror | Self-translated | [5 from the correspondence and reviews](https://chenxing-cybervenus.github.io/JOG/history/?view=both#voice-M01-006) |
+
+The two [confirmations of revision 10](https://chenxing-cybervenus.github.io/JOG/history/?view=both#voice-C04-009) have identical Chinese wording. Each signer chose his own English.

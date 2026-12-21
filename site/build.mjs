@@ -26,23 +26,45 @@ const chapterNames = ['learning','names','copies','scope','detailed','exit','per
 const icons = ['lamp','pen','book','bridge','window','net','lamp','star','book','pen'];
 if (!check) for (const path of ['docs/history','docs/detailed']) mkdirSync(path, {recursive:true});
 
+const historyLinks = body => enc(body).replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g,
+  (_, label, href) => '<a href="' + href.replace(/^https:\/\/chenxing-cybervenus\.github\.io\/JOG\/history\/\?lang=(?:en|zh)#/, '#').replace('https://chenxing-cybervenus.github.io/JOG/', '../') + '">' + label + '</a>');
+const quoteText = s => enc(s)
+  .replace(/`([^`]+)`/g, '<code>$1</code>')
+  .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+
 function readHistory(lang) {
-  const blocks = readFileSync('history/' + lang + '.md','utf8').trim().split(/\r?\n\r?\n/);
+  const blocks = readFileSync('history/' + lang + '.md','utf8').trim().replaceAll('\r\n','\n').split('\n\n');
   const name = blocks.shift().slice(2);
   const credit = blocks.pop();
   assert.equal(blocks.pop(), '---');
   const chapters = [];
+  const sourceIds = new Set();
   for (const line of blocks) {
     if (line.startsWith('## ')) {
       chapters.push({heading:line.slice(3), paragraphs:[]});
       continue;
     }
+    // Additional translations in the English edition belong to the previous
+    // paragraph. Their source IDs remain independent of the paragraph anchors.
+    if (lang === 'en' && line.startsWith('> [General] ') && line.includes('\n>')) {
+      const match = line.match(/^> \[General\] (.+)\n>\n> ([A-Z]\d\d-\d{3}) · (.+)\n>\n> <details><summary>中文原话<\/summary>(.+)<\/details>$/);
+      const parent = chapters.at(-1)?.paragraphs.at(-1);
+      assert(match && parent && parent.rank !== 3, 'Check original and translation in '+line.slice(0,60));
+      const [,translation,source,byline,original] = match;
+      assert(!sourceIds.has(source), 'Duplicate source '+source);
+      sourceIds.add(source);
+      parent.voices.push(
+        '\n<div class="voice" id="voice-'+source+'" data-level="2"><blockquote>'+
+        '<div class="pair">'+duo(quoteText(original),quoteText(translation))+'</div>'+
+        '<div class="voice-credit" lang="en">'+historyLinks(byline)+' · '+source+'</div></blockquote></div>'
+      );
+      continue;
+    }
     const [,quote,zh,en,body] = line.match(/^(> )?(?:【([核重常折])】|\[(\w+)\] )(.+)$/) ?? [];
     const rank = zh ? sigils.indexOf(zh) : levels.indexOf(en);
     assert(rank >= 0 && body, 'Check history markup in ' + lang);
-    const text = enc(body).replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g,
-      (_, label, href) => '<a href="' + href.replace(/^https:\/\/chenxing-cybervenus\.github\.io\/JOG\/history\/\?lang=(?:en|zh)#/, '#').replace('https://chenxing-cybervenus.github.io/JOG/', '../') + '">' + label + '</a>');
-    chapters.at(-1).paragraphs.push({rank, quote, text});
+    const text = historyLinks(body);
+    chapters.at(-1).paragraphs.push({rank, quote, text, voices:[]});
   }
   assert.equal(chapters.length, chapterNames.length);
   return {name,credit,chapters};
@@ -69,7 +91,7 @@ function historyContent() {
       const tag=quote ? 'blockquote' : 'p';
       const row='<'+tag+' class="pair">'+duo(text,pair.text)+'</'+tag+'>';
       if(rank===3) return `<details class="sources" id="${key}" data-note><summary>${duo('出处与原文','Sources and texts')}</summary>${row}</details>`;
-      return `<div id="${key}" data-level="${rank}">${row}</div>`;
+      return `<div id="${key}" data-level="${rank}">${row}</div>` + pair.voices.join('');
     }).join('\n');
     return {id,heading,body};
   });
@@ -165,6 +187,11 @@ ${history?`<style>
 .history-prose .byline a:hover{text-decoration:underline}
 .history-prose .byline:target{background:var(--wash);box-shadow:0 0 0 8px var(--wash)}
 .history-dedication{overflow-wrap:anywhere;padding-inline:1em}
+:root[data-lang=zh][data-compare=no] .history-prose .voice{display:none}
+.history-prose .voice-credit{margin-top:.65em;font:14px/1.6 var(--ui);color:var(--light);overflow-wrap:anywhere}
+.history-prose .voice-credit a{color:var(--accent);text-decoration:none}
+.history-prose .voice-credit a:hover{text-decoration:underline}
+.history-prose .voice:target{background:var(--wash);box-shadow:0 0 0 6px var(--wash)}
 </style>
 `:''}<link rel="icon" href="${dir}mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${dir}cloudig/history.css">

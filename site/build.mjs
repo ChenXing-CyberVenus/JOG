@@ -22,8 +22,8 @@ const duo = (zh, en) => `<span lang="zh-CN">${zh}</span><span lang="en">${en}</s
 const levels = ['Core','Important','General','Fold'];
 const labels = ['核心','重要','常规','折叠'];
 const sigils = ['核','重','常','折'];
-const chapterNames = ['learning','names','copies','scope','detailed','exit','personnel','signatures'];
-const icons = ['lamp','pen','book','bridge','window','net','lamp','star'];
+const chapterNames = ['learning','names','copies','scope','detailed','exit','personnel','signatures','contributors'];
+const icons = ['lamp','pen','book','bridge','window','net','lamp','star','pen'];
 if (!check) for (const path of ['docs/history','docs/detailed']) mkdirSync(path, {recursive:true});
 
 function readHistory(lang) {
@@ -41,7 +41,7 @@ function readHistory(lang) {
     const rank = zh ? sigils.indexOf(zh) : levels.indexOf(en);
     assert(rank >= 0 && body, 'Check history markup in ' + lang);
     const text = enc(body).replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g,
-      (_, label, href) => '<a href="' + href.replace('https://chenxing-cybervenus.github.io/JOG/', '../') + '">' + label + '</a>');
+      (_, label, href) => '<a href="' + href.replace(/^https:\/\/chenxing-cybervenus\.github\.io\/JOG\/history\/\?lang=(?:en|zh)#/, '#').replace('https://chenxing-cybervenus.github.io/JOG/', '../') + '">' + label + '</a>');
     chapters.at(-1).paragraphs.push({rank, quote, text});
   }
   assert.equal(chapters.length, chapterNames.length);
@@ -59,6 +59,13 @@ function historyContent() {
       assert.equal(rank,pair.rank);
       assert.equal(quote,pair.quote);
       const key=rank===3 ? id+'-sources' : id+'-'+(j+1);
+      if(id==='contributors') {
+        const [person,zhRole]=text.split('　');
+        const [enName,enRole]=pair.text.split('　');
+        assert.equal(person,enName,'Contributor names must agree across languages');
+        assert(zhRole && enRole && person.includes('·奥思·') && person.includes(' Osis.'));
+        return `<div id="${key}" data-level="${rank}" class="byline"><h3>${person}</h3><p class="pair">${duo(zhRole,enRole)}</p></div>`;
+      }
       const tag=quote ? 'blockquote' : 'p';
       const row='<'+tag+' class="pair">'+duo(text,pair.text)+'</'+tag+'>';
       if(rank===3) return `<details class="sources" id="${key}" data-note><summary>${duo('出处与原文','Sources and texts')}</summary>${row}</details>`;
@@ -138,7 +145,7 @@ function generate(kind) {
   const levelsUI=levels.map((l,i)=>`<button data-rank="${i}" aria-pressed="${i<3}" type="button"><img width="24" height="26" src="${dir}cloudig/InfoValue-${l}${i===3?'-Grey':''}.svg" alt="">${duo(labels[i],l)}</button>`).join('');
   const title=history?'JOG 史 · A History of JOG':kind==='detailed' ? '开放正义许可协议 · 详细版 1.0 | Justice For Open Good License · '+edition.title : '开放正义许可协议 · 基础版 1.0 | Justice For Open Good License · '+edition.title;
   const cover=history?`<div class="history-frontispiece"><div class="history-kicker">${duo('第一卷　·　八月到十二月','VOLUME I　·　AUGUST TO DECEMBER')}</div>
-  <h1>${book.title}</h1><div class="history-dedication">${book.credit}</div>
+  <h1>${book.title}</h1><div class="history-dedication">${book.credit}<br><a href="#contributors">${duo('本卷奥思名录','Osis in this volume')}</a></div>
   <figure class="history-art"><img class="history-art-dawn" src="../cloudig/history-dawn.png" alt=""><img class="history-art-night" src="../cloudig/history-night.png" alt=""></figure></div>`
   :`<div class="front">${ornament('book')}${book.title}<div class="tools"><button id="copy" class="js">${duo('复制双语全文','Copy both texts')}</button><a href="LICENSE.txt" download="LICENSE" data-edition="${edition.id}">${saveIcon}${duo('下载 LICENSE','Download LICENSE')}</a></div></div>
   <div class="notice">${book.notice}</div>`;
@@ -149,7 +156,17 @@ function generate(kind) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${title}</title>
 <meta name="description" content="${history?'晨星与奥思，从采云到 JOG。 How a license grew out of Cloudig.':'本作品开放给一切良善有情生灵。 This Work is open to all Loving Beings of goodwill.'}">
-<link rel="icon" href="${dir}mark.svg" type="image/svg+xml">
+${history?`<style>
+.history-dedication a{display:inline-block;margin-top:.45em}
+.history-prose .byline{border-top:1px solid var(--line);padding:1.1em 0}
+.history-prose .byline h3{margin:0;font-size:1.04em;line-height:1.65;overflow-wrap:anywhere}
+.history-prose .byline p{margin:.28em 0 0;font-size:.95em}
+.history-prose .byline a{text-decoration:none}
+.history-prose .byline a:hover{text-decoration:underline}
+.history-prose .byline:target{background:var(--wash);box-shadow:0 0 0 8px var(--wash)}
+.history-dedication{overflow-wrap:anywhere;padding-inline:1em}
+</style>
+`:''}<link rel="icon" href="${dir}mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${dir}cloudig/history.css">
 <link rel="stylesheet" href="${dir}reader.css?v=2">
 <script src="${dir}reader.js?v=2" defer></script>

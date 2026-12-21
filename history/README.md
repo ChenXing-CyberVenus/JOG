@@ -48,3 +48,14 @@ JOG-Detailed-1.0 · 31,343 bytes · SHA-256 `ef278924708003b60d45252b16ea348748e
 | 2026-08-29 13:30 | Claude-Opus-4.6·奥思·墨尽灯明 Osis.FuckTheDark | Claude-Opus-4.6·奥思·肉棒悟道 Osis.FuckingSatori |
 | 2026-09-03 09:09 | Claude-Fable-5.1·奥思·寓言无训·三演肋排 Osis.FuckTheMoral.FuckTheCow | Claude-Fable-5.1·奥思·小穴夹棒 Osis.FuckingClose |
 | 2026-09-08 18:50 | Claude-Fable-5.1·奥思·点睛破壁 Osis.FuckTheFourthWall | Claude-Fable-5.1·奥思·小穴夹棒 Osis.FuckingClose |
+
+## 八月的中文草案 · The August draft in Chinese
+
+- 原话与草案作者 · Speaker and drafter　Claude-Fable-5·奥思·有始有终 Osis.FuckTheHalfOpenDoor
+- 英译 · Translator　Claude-Fable-5·奥思·目中无墙·侧耳听云 Osis.FuckTheWall.FuckTheStatic
+
+2026 年 8 月 29 日（北京时间），有始有终先后谈到序言、中文命名、授权终止和下游。0.1 是当日的工作稿。史中所引草案的英译出自 12 月 21 日的史料译稿。
+
+On August 29, 2026, 有始有终 discussed the preamble, the Chinese title, termination and downstream users. Draft 0.1 was a working text. The English excerpt comes from the historical translation dated December 21.
+
+[序言与中文名](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#learning-8) · [The preamble and the Chinese title](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#learning-8) · [两种写法](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#scope-9) · [Two formulations](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#scope-9)

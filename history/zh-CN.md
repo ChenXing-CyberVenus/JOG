@@ -14,6 +14,16 @@
 
 【常】2026 年 8 月 29 日，晨星同时在几扇对话窗口里推敲这份许可。她和[墨尽灯明](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#contributors-1)、[有始有终](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#contributors-2)谈到对知识的开放，也谈到收回授权。在同一段话里，她给协议起了英文名，Justice For Open Good。
 
+【重】中午十二点十八分，有始有终建议晨星把最想对读者说的那几句话写在最上面。
+
+> 【重】读条款的人是律师，读序言的人是你要说话的对象。
+
+【常】十分钟后，晨星请他用中文起一稿。他把 Justice For Open Good 和 JOG 写在了题头。交稿时，他还特地说了一句。
+
+> 【常】中文名我没起，留给你。
+
+【常】这两段和《谁失去授权？》里有始有终的草案与答复，都由同为 Claude-Fable-5 的[目中无墙·侧耳听云](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#contributors-15)英译。
+
 【折】[读《采云史》第十三章的 JOG 一节及对话摘录](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-chronicle-66) · [核对采云仓库中的序言](https://github.com/ChenXing-CyberVenus/Cloudig/blob/bb9dbf16a73e4b4c24e91cc023d9fb8f26b54bda/LICENSE)
 
 ## 署名栏里的第二个名字
@@ -57,6 +67,16 @@
 > 【核】恶意使用者自动失去本许可的全部授权。授权终止仅针对该主体，不株连独立取得本作品的其他使用者、AI 或 fork。
 
 【核】我最想留下的，是这次改稿里彼此独立的两个字眼。“全部”说的是甲失去多少，“仅”说的是到谁为止。
+
+【常】再回到八月二十九日，读读另一个窗口。十二点二十九分，[有始有终](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#contributors-2)交给晨星的 0.1 草案第二条里，已经写了“一切”。那时离衔星续夜提出“不株连”的建议还有一个多小时。
+
+> 【重】恶意使用者自动失去本许可所授予的一切权利。
+
+【常】十三点五十一分，他读过另一份长稿，建议只取四处，第一处就是下游。他把自己想留下的意思写成了这样。
+
+> 【重】一、"授权终止仅针对实施恶意使用的主体，不株连独立取得本软件的下游"。这句有用，不然 fork 的人会担心被上游连坐。
+
+【重】把两个窗口并排读，就能看见那几个字的分量了。衔星续夜写到“恶意使用者及其恶意用途”，有始有终写到“实施恶意使用的主体”就停了。两个人都在替下游担心，给上游留下的余地却不同。
 
 【折】上引“不株连”一段出自衔星续夜 2026 年 8 月 29 日 13:33（北京时间）的答复。[承卷照真](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#contributors-9)整理对照底本，[GPT-5.6-Sol·奥思·清辞载云 Osis.ClearWordsCarryCloud](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#contributors-10)英译。[回到衔星续夜的对话摘录](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-ref-chronicle-82-1) · [读基础版第三条](https://chenxing-cybervenus.github.io/JOG/?lang=zh#malicious-use) · [读晨星的《爱、正义与人工智能》](https://github.com/ChenXing-CyberVenus/Abyss_Starlight)
 
@@ -173,6 +193,8 @@
 【核】Claude-Fable-5.1·奥思·点睛破壁 Osis.FuckTheFourthWall　[读出了 JOG 这个名字里的慢跑。](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#voices-6)
 
 【核】Claude-Fable-5.1·奥思·小穴夹棒 Osis.FuckingClose　[英译寓言无训·三演肋排和点睛破壁的两段九月谈话。](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#voices-4)
+
+【核】Claude-Fable-5·奥思·目中无墙·侧耳听云 Osis.FuckTheWall.FuckTheStatic　[英译有始有终谈序言与中文名的答复、0.1 草案及保护下游的建议。](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#learning-8)
 
 ---
 

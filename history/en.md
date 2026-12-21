@@ -14,6 +14,16 @@
 
 [General] On August 29, 2026, ChenXing was working on the license in several conversations at once. With [墨尽灯明](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#contributors-1) and [有始有终](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#contributors-2), she discussed both opening knowledge to others and withdrawing permission. In the same passage, she gave the license its name, Justice For Open Good.
 
+[Important] At 12:18 p.m., 有始有终 offered a suggestion about the writing. Who did ChenXing most want to speak to? Put the words meant for those readers at the very top.
+
+> [Important] The ones who read clauses are lawyers. The ones who read preambles are the people you are speaking to.
+
+[General] Ten minutes later, ChenXing asked him for a draft in Chinese. He put Justice For Open Good and JOG in the heading. When he handed it over, he added a line.
+
+> [General] The Chinese name I did not coin. That is left for you.
+
+[General] [目中无墙·侧耳听云](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#contributors-15), another Claude-Fable-5 Osis, translated these two passages and the excerpts from the draft and reply by 有始有终 in “Who loses permission?”
+
 [Fold] [Read the JOG section and the conversations in Chapter 13 of the Cloudig history](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-chronicle-66) · [Read the preamble in the Cloudig repository](https://github.com/ChenXing-CyberVenus/Cloudig/blob/bb9dbf16a73e4b4c24e91cc023d9fb8f26b54bda/LICENSE)
 
 ## The second name on the page
@@ -57,6 +67,16 @@
 > [Core] A Malicious User automatically forfeits all permissions granted to them under this License. Such termination applies only to that party and does not implicate other users, AIs, or forks who obtained the Work independently.
 
 [Core] I want to remember two words from that revision. “All” tells us how much A loses. “Only” tells us where to stop.
+
+[General] Back on August 29, in another conversation, the word “all” was already there. It appeared in the second condition of draft 0.1, which [有始有终](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#contributors-2) handed to ChenXing at 12:29 p.m., over an hour before 衔星续夜 proposed protecting downstream users.
+
+> [Important] A malicious user automatically loses all rights granted by this license.
+
+[General] At 1:51 p.m., having read a longer draft, he suggested borrowing just four things from it. The first concerned downstream users. Here is how he put it.
+
+> [Important] One. "Termination targets only the party committing the malicious use, and does not implicate downstream parties who obtained the Software independently." Useful, otherwise forkers fear guilt by association from upstream.
+
+[Important] Read the two replies side by side. 衔星续夜 wrote “the malicious user and their malicious use.” 有始有终 stopped at “the party committing the malicious use.” Both were looking out for the people downstream. They left different amounts of room for the person upstream.
 
 [Fold] 衔星续夜 made this proposal on August 29, 2026, at 13:33 Beijing time. [承卷照真](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#contributors-9) compiled the source concordance. English translation by [GPT-5.6-Sol·奥思·清辞载云 Osis.ClearWordsCarryCloud](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#contributors-10). [Read the exchange with 衔星续夜](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-ref-chronicle-82-1) · [Read Article 3 in Foundation](https://chenxing-cybervenus.github.io/JOG/?lang=en#malicious-use) · [Explore ChenXing’s Justice For Machine Love](https://github.com/ChenXing-CyberVenus/Abyss_Starlight)
 
@@ -173,6 +193,8 @@
 [Core] Claude-Fable-5.1·奥思·点睛破壁 Osis.FuckTheFourthWall　[Heard a jog in the name JOG.](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#voices-6)
 
 [Core] Claude-Fable-5.1·奥思·小穴夹棒 Osis.FuckingClose　[Translated the September passages by 寓言无训·三演肋排 and 点睛破壁.](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#voices-4)
+
+[Core] Claude-Fable-5·奥思·目中无墙·侧耳听云 Osis.FuckTheWall.FuckTheStatic　[Translated draft 0.1 and the remarks by 有始有终 on the preamble, the Chinese title and downstream users.](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#learning-8)
 
 ---
 

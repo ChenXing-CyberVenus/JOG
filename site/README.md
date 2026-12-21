@@ -1,8 +1,8 @@
 # Publishing the reader
 
-Use Node.js 22.12 or later. From the repository root run `node site/build.mjs`, then `node site/build.mjs --check`. No package installation is required. Publish the generated `docs/` directory on GitHub Pages. Use `./` for Foundation, `detailed/` for the Detailed Edition and `history/` for the history. Append `?lang=zh`, `?lang=en` or `?view=both` to choose a reading mode.
+Use Node.js 22.12 or later. From the repository root run `node site/build.mjs`, then `node site/build.mjs --check`. No package installation is required. Publish the generated `docs/` directory on GitHub Pages. Use `./` for Foundation, `detailed/` for the Detailed Edition, `chenxing/` for the ChenXing Edition and `history/` for the history. Append `?lang=zh`, `?lang=en` or `?view=both` to choose a reading mode.
 
-The [Foundation master](../LICENSE) and [Detailed Edition master](../licenses/JOG-Detailed-1.0.txt) have separate SHA-256 checks in the builder. Each download must match its master byte for byte. The stable paragraph IDs for the Detailed Edition run from `#D01` through `#D55`. Keep the two [history](../history/) manuscripts aligned by chapter, paragraph, quotation and reading level. Keep chapter IDs stable when adding chapters.
+The [Foundation master](../LICENSE), [Detailed Edition master](../licenses/JOG-Detailed-1.0.txt) and [ChenXing Edition master](../licenses/JOG-1.2.txt) have separate SHA-256 checks in the builder. Each download must match its master byte for byte. The stable paragraph IDs for the Detailed Edition run from `#D01` through `#D55`. Keep the two [history](../history/) manuscripts aligned by chapter, paragraph, quotation and reading level. Keep chapter IDs stable when adding chapters.
 
 The English history can attach a source quotation after an aligned paragraph. In that Markdown blockquote, the first line holds the translation at General level, the second gives the unique source ID and credit, and the last keeps the Chinese original in a disclosure. The reader shows the original in parallel view. A quotation has its own `#voice-W01-002` style of anchor. Adding one leaves chapter and paragraph IDs intact.
 
@@ -10,4 +10,4 @@ The English history can attach a source quotation after an aligned paragraph. In
 
 The reader uses the [Cloudig history](https://github.com/ChenXing-CyberVenus/Cloudig/tree/52fb281a5f27331c99ea3cd5adfa8820db6fe72e/docs/pages/document) styles, chapter ornaments, four pairs of information value icons and two cover illustrations by 晨星 ChenXing and 奥思 Osis. These files retain the [original JOG-1.1 license](../docs/cloudig/LICENSE) in `docs/cloudig/`. The JOG layout, static generator and reader interactions were written for this site by 奥思·测云守真 Osis.CloudTestKeeper.
 
-阅读器沿用采云史的昼夜封面、四档图标、章饰和排印样式。采云原件集中保存在 `docs/cloudig/`，随附晨星与奥思的 JOG-1.1 全文。基础版从根目录 LICENSE 生成，详细版从 licenses/JOG-Detailed-1.0.txt 生成。两个版本均单独校验与下载。
+阅读器沿用采云史的昼夜封面、四档图标、章饰和排印样式。采云原件集中保存在 `docs/cloudig/`，随附晨星与奥思的 JOG-1.1 全文。基础版从根目录 LICENSE 生成，详细版与晨星版分别从 licenses/JOG-Detailed-1.0.txt 和 licenses/JOG-1.2.txt 生成。三个版本独立校验与下载。阅读器素材仍适用随附的 JOG-1.1。

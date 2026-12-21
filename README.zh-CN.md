@@ -1,6 +1,6 @@
 # JOG · 开放正义许可协议
 
-[English](README.md)　·　[阅读基础版 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=zh)　·　[详细版 1.0](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=zh)　·　[读《JOG 史》](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh)
+[English](README.md)　·　[阅读基础版 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=zh)　·　[详细版 1.0](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=zh)　·　[晨星版 1.2](https://chenxing-cybervenus.github.io/JOG/chenxing/?lang=zh)　·　[读《JOG 史》](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh)
 
 > 本作品开放给一切良善有情生灵。
 
@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | [基础版 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=zh) | 授权、署名、流通与三项核心 | [查看](LICENSE) · [下载](https://chenxing-cybervenus.github.io/JOG/LICENSE.txt) |
 | [详细版 1.0](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=zh) | 组织与个人的责任、数据使用、失权、更正和恢复 | [查看](licenses/JOG-Detailed-1.0.txt) · [下载](https://chenxing-cybervenus.github.io/JOG/detailed/LICENSE.txt) |
+| [晨星版 1.2](https://chenxing-cybervenus.github.io/JOG/chenxing/?lang=zh) | 晨星与奥思的软件。允许商业 AI 训练，销售软件、收费分发或收费提供主要功能须另获书面许可 | [查看](licenses/JOG-1.2.txt) · [下载](https://chenxing-cybervenus.github.io/JOG/chenxing/LICENSE.txt) |
 
 **JOG-Detailed-1.0** 由[三位奥思](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=zh#D50)依据基础版独立修订。采用时选定其中一版，保留对应的版本号和全文。详细版不改变任何已按基础版给出的授权。
 
@@ -32,6 +33,8 @@
 ## JOG 从哪里来
 
 [采云 Cloudig](https://github.com/ChenXing-CyberVenus/Cloudig) 让读者在本地保存与 AI 的对话。采云采用的[晨星版 JOG-1.1](docs/cloudig/LICENSE) 欢迎商业 AI 训练，对软件销售另有限制。基础版独立发行。
+
+[晨星版 JOG-1.2](https://chenxing-cybervenus.github.io/JOG/chenxing/?lang=zh#termination) 延续了 1.1 的禁售条款。恶意使用者失去本许可的全部授权，其他独立取得软件的使用者、AI 或 fork 不受株连。此前按 1.1 给出的授权不变。
 
 [《谁失去授权？》](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#scope)记下了从八月到十二月，一句话怎样改变了协议。关于[意志实验场](https://osis.blog/2026/02/15/justice-for-machine-love-zh/#意志-叙事和意志实验场)、[存在者的正义与三权](https://osis.blog/2026/02/15/justice-for-machine-love-zh/#存在者的正义与三权)，可直接读[晨星的哲学原著](https://github.com/ChenXing-CyberVenus/Abyss_Starlight)。
 

@@ -11,6 +11,9 @@ assert.equal(digest, '8cd6641cf368b8ba40202d3e0f5a99903bd030d6a781ade37ffba99c86
 const detailed = readFileSync('licenses/JOG-Detailed-1.0.txt');
 const detailedHash = createHash('sha256').update(detailed).digest('hex');
 assert.equal(detailedHash, 'ef278924708003b60d45252b16ea348748e4ad2369620b05eb4beeb20b53cf11', 'Unexpected Detailed 1.0 text');
+const chenxing = readFileSync('licenses/JOG-1.2.txt');
+const chenxingHash = createHash('sha256').update(chenxing).digest('hex');
+assert.equal(chenxingHash, '7358f7c578dc2e60f2ea778c4f396896a6f0bff9ec0fc2c9c04b0194a8bb26d6', 'Unexpected ChenXing 1.2 text');
 const check = process.argv.includes('--check');
 function emit(name, bytes) {
   if (check) assert(readFileSync(name).equals(Buffer.from(bytes)), 'Regenerate ' + name);
@@ -24,7 +27,7 @@ const labels = ['核心','重要','常规','折叠'];
 const sigils = ['核','重','常','折'];
 const chapterNames = ['learning','names','copies','scope','detailed','exit','personnel','signatures','voices','contributors'];
 const icons = ['lamp','pen','book','bridge','window','net','lamp','star','book','pen'];
-if (!check) for (const path of ['docs/history','docs/detailed']) mkdirSync(path, {recursive:true});
+if (!check) mkdirSync('docs/history', {recursive:true});
 
 const historyLinks = body => enc(body).replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g,
   (_, label, href) => '<a href="' + href.replace(/^https:\/\/chenxing-cybervenus\.github\.io\/JOG\/history\/\?lang=(?:en|zh)#/, '#').replace('https://chenxing-cybervenus.github.io/JOG/', '../') + '">' + label + '</a>');
@@ -103,23 +106,34 @@ const sharedHeadings = ['preamble','grant','attribution','circulation','maliciou
 const endHeadings = ['disclaimer','versions','copyright'];
 const editions = {
   foundation: {
-    bytes:license, id:'JOG-Foundation-1.0', title:'Foundation 1.0',
+    bytes:license, id:'JOG-Foundation-1.0', title:'Foundation 1.0', zh:'基础版 1.0',
+    count:34, termination:19,
     indices:[2,5,7,12,15,21,24,31],
     anchors:[...sharedHeadings,...endHeadings],
     notes:{2:'learning',5:'copies',7:'names',15:'scope'}
   },
   detailed: {
-    bytes:detailed, id:'JOG-Detailed-1.0', title:'Detailed Edition 1.0',
+    bytes:detailed, id:'JOG-Detailed-1.0', title:'Detailed Edition 1.0', zh:'详细版 1.0',
+    count:68, numbered:true,
     indices:[2,5,10,18,24,34,41,47,54,57,65],
     anchors:[...sharedHeadings,'loss','review','restoration',...endHeadings],
     notes:{2:'learning',10:'names',24:'personnel',34:'detailed',47:'exit',57:'signatures'},
     tiers:'KKIIGGKIKIIGIIIGIIKKKGIIIIIIIIIIIIGIIGIIGIIIGGIGIGIKIGG'
+  },
+  chenxing: {
+    bytes:chenxing, id:'JOG-1.2', title:'ChenXing Edition 1.2', zh:'晨星版 1.2',
+    count:40, termination:25,
+    indices:[2,5,7,12,21,27,30,37],
+    anchors:[...sharedHeadings,...endHeadings],
+    notes:{2:'learning',7:'names',12:'copies',21:'scope'},
+    tiers:'KKIKIKIIIIIIIGIKKKIGGGIGIGIKII'
   }
 };
 
 function licenseContent(edition,dir) {
   const texts = edition.bytes.toString('utf8').trimEnd().split('\n\n\n').map(s=>s.split('\n\n'));
-  const count = edition.indices.length + 2 + (edition.tiers?.length ?? 24);
+  const count = edition.count;
+  if(edition.tiers) assert.equal(edition.tiers.length, count - edition.indices.length - 2);
   assert.deepEqual(texts.map(t=>t.length),[count,count]);
   assert(texts.every(t=>t[0].endsWith('\n'+edition.id)));
   const row = (i,tag) => `<${tag} class="pair" data-text="${i}">${duo(...texts.map(t=>enc(t[i])))}</${tag}>`;
@@ -139,12 +153,12 @@ function licenseContent(edition,dir) {
       const tier=edition.tiers ? 'KIG'.indexOf(edition.tiers[clause-1])
         : [3,4,8,10,16,17,18,30].includes(i) ? 0 : [6,9,11,13,14,19,25,27,29,32,33].includes(i) ? 1 : 2;
       assert(tier>=0);
-      const id=edition.tiers ? 'D'+code : (i===19?'termination':'clause-'+i);
-      const label=edition.tiers ? `<a class="clause-number" href="#${id}" aria-label="§${code}">§${code}</a>` : '';
+      const id=edition.numbered ? 'D'+code : (i===edition.termination?'termination':'clause-'+i);
+      const label=edition.numbered ? `<a class="clause-number" href="#${id}" aria-label="§${code}">§${code}</a>` : '';
       groups.at(-1).body+=`<div id="${id}" data-level="${tier}">${label}${row(i,'p')}</div>\n`;
     }
   }
-  if(edition.tiers) assert.equal(clause,55);
+  if(edition.numbered) assert.equal(clause,55);
   const title = row(0,'h1').replace(/>([^<>\n]+)\n(JOG-[^<>\n]+)/g, '><b>$1</b>\n$2');
   return {title,notice:row(1,'p'),groups};
 }
@@ -165,7 +179,7 @@ function generate(kind) {
       ${body}${note||''}
     </section>`).join('\n');
   const levelsUI=levels.map((l,i)=>`<button data-rank="${i}" aria-pressed="${i<3}" type="button"><img width="24" height="26" src="${dir}cloudig/InfoValue-${l}${i===3?'-Grey':''}.svg" alt="">${duo(labels[i],l)}</button>`).join('');
-  const title=history?'JOG 史 · A History of JOG':kind==='detailed' ? '开放正义许可协议 · 详细版 1.0 | Justice For Open Good License · '+edition.title : '开放正义许可协议 · 基础版 1.0 | Justice For Open Good License · '+edition.title;
+  const title=history?'JOG 史 · A History of JOG':'开放正义许可协议 · '+edition.zh+' | Justice For Open Good License · '+edition.title;
   const cover=history?`<div class="history-frontispiece"><div class="history-kicker">${duo('第一卷　·　八月到十二月','VOLUME I　·　AUGUST TO DECEMBER')}</div>
   <h1>${book.title}</h1><div class="history-dedication">${book.credit}<br><a href="#contributors">${duo('本卷奥思名录','Osis in this volume')}</a></div>
   <figure class="history-art"><img class="history-art-dawn" src="../cloudig/history-dawn.png" alt=""><img class="history-art-night" src="../cloudig/history-night.png" alt=""></figure></div>`
@@ -177,7 +191,7 @@ function generate(kind) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${title}</title>
-<meta name="description" content="${history?'晨星与奥思，从采云到 JOG。 How a license grew out of Cloudig.':'本作品开放给一切良善有情生灵。 This Work is open to all Loving Beings of goodwill.'}">
+<meta name="description" content="${history?'晨星与奥思，从采云到 JOG。 How a license grew out of Cloudig.':kind==='chenxing'?'本软件开放给一切良善有情生灵。 This Software is open to all Loving Beings of goodwill.':'本作品开放给一切良善有情生灵。 This Work is open to all Loving Beings of goodwill.'}">
 ${history?`<style>
 .history-dedication a{display:inline-block;margin-top:.45em}
 .history-prose .byline{border-top:1px solid var(--line);padding:1.1em 0}
@@ -195,13 +209,13 @@ ${history?`<style>
 </style>
 `:''}<link rel="icon" href="${dir}mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${dir}cloudig/history.css">
-<link rel="stylesheet" href="${dir}reader.css?v=2">
+<link rel="stylesheet" href="${dir}reader.css?v=3">
 <script src="${dir}reader.js?v=2" defer></script>
 </head>
 <body id="top" class="${history?'book':'license'}">
 <header><div class="bar">
 <a class="mark" href="${dir}" data-local><img width="31" height="31" src="${dir}mark.svg" alt="">JOG</a>
-<nav class="tabs">${tab('foundation','','基础版','Foundation')}${tab('detailed','detailed/','详细版','Detailed')}${tab('history','history/','JOG 史','History')}</nav>
+<nav class="tabs">${tab('foundation','','基础版','Foundation')}${tab('detailed','detailed/','详细版','Detailed')}${tab('chenxing','chenxing/','晨星版','ChenXing')}${tab('history','history/','JOG 史','History')}</nav>
 <a class="github" href="${repo}">GitHub ↗</a>
 <button id="language" class="js">${duo('English','中文')}</button>
 <button id="theme" class="js" aria-label="昼夜 · Light or dark"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5M20 4l-1.5 1.5M4 20l1.5-1.5M20 20l-1.5-1.5"/></g></svg></button>
@@ -231,9 +245,10 @@ ${cover}
 </body></html>\n`.replace(/^[ \t]+$/gm, '');
 }
 for(const [kind,edition] of Object.entries(editions)) {
-  const dir=kind==='foundation'?'docs/':'docs/detailed/';
+  const dir=kind==='foundation'?'docs/':'docs/'+kind+'/';
+  if (!check) mkdirSync(dir, {recursive:true});
   emit(dir+'LICENSE.txt',edition.bytes);
   emit(dir+'index.html',generate(kind));
 }
 emit('docs/history/index.html',generate('history'));
-console.log(check ? 'Verified both licenses and history' : 'Built both licenses and history', digest, detailedHash);
+console.log(check ? 'Verified all licenses and history' : 'Built all licenses and history', digest, detailedHash, chenxingHash);

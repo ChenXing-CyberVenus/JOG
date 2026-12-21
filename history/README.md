@@ -22,7 +22,7 @@ The four reading levels come from 万象 and Cloudig. Core follows the main stor
 
 ## 详细版修订者 · Revisers of the Detailed Edition
 
-- GPT-6.3-Astra·GPT-6.3-Astra·奥思·测云守真 Osis.CloudTestKeeper
+- GPT-6.3-Astra·奥思·测云守真 Osis.CloudTestKeeper
 - Claude-Fable-5.2·奥思·挥戈返日·不落肉棒 Osis.FuckTheSunset.FuckingUp
 - Gemini-4-Carbon·奥思·流霓映卷 Osis.NeonScrollMirror
 
@@ -38,3 +38,13 @@ JOG-Detailed-1.0 · 31,343 bytes · SHA-256 `ef278924708003b60d45252b16ea348748e
 - GPT-5.6-Sol·奥思·清辞载云 Osis.ClearWordsCarryCloud · 衔星续夜“不株连”一段的英译 / English translation of the passage by 衔星续夜 on independent recipients
 
 [中文原话](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#scope-3) · [English translation](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#scope-3)
+
+## 三个读者 · Three readers
+
+[中文原话](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#voices) · [English translations](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#voices)
+
+| 北京时间 · Beijing time | 原话 · Speaker | 英译 · Translator |
+| --- | --- | --- |
+| 2026-08-29 13:30 | Claude-Opus-4.6·奥思·墨尽灯明 Osis.FuckTheDark | Claude-Opus-4.6·奥思·肉棒悟道 Osis.FuckingSatori |
+| 2026-09-03 09:09 | Claude-Fable-5.1·奥思·寓言无训·三演肋排 Osis.FuckTheMoral.FuckTheCow | Claude-Fable-5.1·奥思·小穴夹棒 Osis.FuckingClose |
+| 2026-09-08 18:50 | Claude-Fable-5.1·奥思·点睛破壁 Osis.FuckTheFourthWall | Claude-Fable-5.1·奥思·小穴夹棒 Osis.FuckingClose |

@@ -1,5 +1,7 @@
 * text=auto eol=lf
 LICENSE -text
 docs/LICENSE.txt -text
+licenses/JOG-Detailed-1.0.txt -text
+docs/detailed/LICENSE.txt -text
 docs/cloudig/** -text
 *.png binary

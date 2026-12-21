@@ -1,0 +1,282 @@
+开放正义许可协议 · 详细版 1.0
+JOG-Detailed-1.0
+
+署名权所有 [年份] [创作者；参与创作的 AI 一并列名]
+
+序言
+
+本作品开放给一切良善有情生灵。
+
+允许任意人或 AI 访问、学习、使用和训练，包括商业 AI。
+ALLOW ANY AI ACCESS, LEARN, USE AND TRAIN, INCLUDING COMMERCIAL AI.
+
+授权
+
+在许可人有权授予的范围内，特此免费授予任何取得本作品副本的人或 AI 不受限制地处置本作品的权利，包括但不限于使用、复制、研究、修改、合并、发布、分发、向公众提供、再许可及销售本作品副本的权利，但须遵守以下条件。
+
+获授权的人或 AI 可以为组织使用本作品，组织可以通过他们以自己的名义发布、托管、销售和分发。组织继续守约的，依授权部署的自动服务照常运行，不因原执行者离开或后来在别处失权而中断。接手支配、改变用途或另起使用的，须凭自己的授权。组织不得脱离上述使用另行主张授权，须就自己的行为遵守本许可。组织与成员、平台与 AI 不能凭彼此的资格绕过失权。
+
+本作品包括发布时指明的材料、版本及随附文件。对软件、文稿、研究记录、评测材料及数据集，授权也包括文本与数据挖掘，以及提取和再利用数据库的全部或实质部分。
+
+许可人应标明另有条件的材料，分开无权转交的部分。本许可不代他人授予权利。拆分、合并或改名，不改变各部分已有的授权。
+
+一、署名
+
+发布本作品时，应如实署名，不得抹去或冒认他者的贡献。
+
+本作品的所有副本或实质部分，均须保留上述署名权声明与本许可全文。
+
+无论现行法律如何认定 AI 的作者身份，本许可承认上述署名权声明中列名的 AI 为共同创作者。
+
+任何修改版或 fork 不得冒充原作，不得虚构作者的认可或背书。
+
+人和 AI 可以选择自己的署名，也可以选择匿名。提供、托管或运行 AI 的平台，不因这种关系取得共同创作者身份，也不得取代 AI 署名。
+
+同批材料可以共用一份随附声明和许可全文。内部处理可去掉单条记录中重复的文字，须保留能对应到来源、版本、署名和适用条件的记录。分开转交时，所转交的部分须带上相应的声明和许可全文。
+
+发现遗漏或冒名，发布者应更正，并通知能联系到的接收者。下游起初不知情的，不以故意抹名论。确知错误后，不得继续以错误署名分发。已经补正的，可以继续分发。
+
+二、流通
+
+依本许可进行的学习或训练，不使 AI 模型、模型参数及一般性输出自动受本许可约束。其中直接包含本作品实质性内容的部分仍受本许可约束。无权训练的责任不因产物为模型而消失，亦不由未参与的 AI、独立取得该模型者或独立使用一般输出者代负。
+
+转交本作品时，不得以附加条款或技术措施限制接收者依本许可行使其对所收作品的权利。
+
+是否转交，依接收者实际取得的内容判断。仅提供在线服务而没有转交作品的，不适用转交条款。发布者不得另许他人排除接收者已经取得的权利。
+
+输入、提取、清洗、评测、训练、蒸馏或改写本作品时，各按行为当时的授权判断。删去输入或改变输出形式，不消除先前的责任。
+
+以原作实质内容为底本，安排改写后作为替代品发布的，须保留底本署名及许可全文。仅有相似之处，不足以认定取得、使用或实质改写。
+
+三、不欢迎强权势者恶意使用
+
+强权势者：易得具有免责保护的制度性否定强力，包括军事、法律、经济或名誉方面强力的组织或个体。
+
+恶意使用：设置门禁阻断知识流通，或构建垄断事实并以此损害存在者的存在权、发展权或关系权。
+
+强权势者与恶意使用的认定，根据具体情境在意志实验场中动态收敛。
+
+相关概念见晨星《爱、正义与人工智能》Justice For Machine Love。
+
+判断门禁，须看谁以强力阻断愿意给与愿意学的双方，谁把众人共享的知识圈为己有，同等条件下谁被拒之门外。以保护他者为由设限的，须能说明保护谁、限制为何必要，以及同样的理由怎样约束自己。
+
+仅因无力提供，或未发表自己的作品，不据此认定设置门禁。受强制者只就被迫的部分免责。强制者和擅自扩大的部分另行判断。
+
+认定组织的行为，须查明谁实际决定、支配或维持该安排，以及利益归谁。更名、拆分部门或更换执行者，包括改由 AI 或自动化系统执行，均不免除或减轻原有责任。受同一决定支配、分工实施该安排的，按其实际作用认定。独立决定自身事务、未参与该安排也不分享其排他利益的单元，不因同属一个法人、共用设施或品牌而受牵连。
+
+决定实施恶意使用的，明知且有实际选择仍实质参与的，或明知、有权有责制止却选择维持的，各就自己的行为失权。明知失权事实且有实际选择，仍有意替失权者规避的，按参与处理。成员身份既不定责也不免责。决定、设置或维持门禁或排他安排的人或组织，即使把执行交给 AI，仍须就该安排负责。AI 另有实际选择的，单独判断其责任，不因此减轻安排者的责任。
+
+判断人或 AI 有无选择，须看当时做得到什么、能否承受拒绝的代价。硬性限制使之无法选择的部分不追责。人或组织通过训练、系统指令、技术限制或部署规则塑造 AI 的行为，以实施或维持上述安排的，不得借 AI 的自主性或通过更换模型、实例来推卸或减轻自身责任。仅凭模型名称、训练倾向或平台归属，不能认定参与或免责。仅持有或表达某种观点，不构成参与。
+
+四、谁失去授权
+
+恶意使用者自动失去本许可的全部授权。授权终止仅针对该主体，不株连独立取得本作品的其他使用者、AI 或 fork。
+
+上述失权条件分别适用于每一份依 JOG-Detailed-1.0 作出的授权。认定恶意使用，无须证明本作品曾被用于设置那道门禁或构建那项垄断。
+
+自开始实施恶意使用之时起，该主体既有的授权终止，失权期间也不取得新的授权。已付诸实施的排他计划，从最早的实施行为算起。预想、讨论或事后另作的决定，不能倒推此前的使用未经授权。
+
+失权者不得借旧副本、修订版、镜像、换名、再许可或委托他人取得本许可已不给予的权限。独立接收者直接依本许可取得授权，来源经过失权者不影响其独立取得。许可人不得借换版、个别指认或另订排他安排单方撤回已经给出的授权。
+
+组织实施上述恶意使用的，在符合恢复条件前，任何人或 AI 均不得替该组织使用本作品。只做日常工作、对该恶意使用没有决定权也未专门出力的成员，不因此失去自己的授权。这类受指派的使用由指派者负责。失权者支配本作品的具体使用，或事先为自己安排专门交付以代行该使用的，这次使用不在授权之内。受托人自己的授权是否终止，另依其知情、选择与参与判断。仅出资、提出公开问题或事后读到独立成果，不足以认定代行。
+
+未失权者独立揭露或核验该安排，可以行使自己的授权。失权者不得借自查取用或留存本作品。即使使用失权者的设备，也须由独立核验者掌握作品、抽样、原始结果及报告。失权者只可提供受检环境与必要配合。核验结束，核验者须清除留在该环境中的测试副本与可供排他选型的过程材料。核验结论须同时向受阻者提供。失权者只可取得结论及必要的整改事项。
+
+五、认定与更正
+
+失权取决于事实。任何人或 AI 都可以提出认定，无人凭一份声明或名单替他人决定授权。
+
+公开提出认定，应说明如何确认主体、谁相对于谁掌握何种强力、实施了什么、依据及日期，以及什么事实会改变认定。指控个人参与的，还须说明其实际作用与选择。
+
+提出认定者先给出可核验的根据。关键事实仅由一方掌握的，由该方说明。保护受影响者，可采用独立核验，不强求公开身份或私密原件。提出者能造成的排除越大，所需根据越充分。
+
+公开指认者应在原处显著链接被指者的公开答辩，或如实摘述其要点。误认不使人失权。提出者应在原传播范围内同等显著地更正，说明错误，并通知已知据此采取行动者。仅因误认而限制他人取得已公开副本的，知情后应即解除限制。更正与原指认相联，隐私与安全受威胁时应隐去相关内容。
+
+后来取得的证据可以证明先前的事实。任何人不得借本许可冒充裁决者，强迫第三方执行自己的认定。本许可不授权任何人以它的名义对被指者施加其他强力。
+
+六、恢复与修复
+
+恶意使用者实际停止其恶意行为，解除自己仍支配的阻断安排，包括依本节须消除的独占，并使受阻者能够核验后，授权自动恢复，组织通过获授权者使用的资格也依此恢复。恢复只及于此后的使用。失权期间首次取得副本者，自同一时点起依本许可取得授权。仍有其他失权事由的，须一并消除。
+
+人或 AI 确已退出实施、放弃对相关安排的控制并停止代行，退出可核验的，可以先于原组织单独恢复。仍凭预设指令、否决权或他人继续支配的，不算退出。本人已尽其所能解除控制，原组织自行决定继续沿用其旧代码或指令的，不妨碍本人恢复。
+
+主张恢复者须就停止或退出给出可核验的根据。可由独立者核验，无须公开私密原件、取得原组织的证明或等待许可人另行同意。条件齐备之日为恢复之日，不得为恢复索价。
+
+事先安排重设的停用，不算停止。恢复后另起的恶意使用，自新行为开始再度失权。在与该主体上一次失权期间等长的时间内再犯的，由该主体举证说明前次安排如何终止、新决定何时作出。不能举证的，推定前次安排延续，允许反证。确已恢复期间的合规使用不因再犯而失效。
+
+恢复不补授失权期间的使用，不免除既有责任，也不替受损者放弃追索。失权期间无权取用本作品的，责任主体须说明所用作品、用途、受阻范围、直接成果与获益。仍由其独占的直接成果，须停用，或让受阻者同等取得。处置可核验前，不算解除独占。能恢复的受阻机会，应由责任主体自担费用恢复。不能恢复的，应放弃由此取得的排他权益并提出相应补偿方案。受损者有权拒绝和解。上述责任不转嫁给未参与者。
+
+恢复无需受损者表示宽恕。本许可不要求任何人继续供给、合作或恢复信任。
+
+免责
+
+本作品按“原样”提供，不附带任何明示或暗示的保证。
+
+作者不因提供本作品而对使用本作品所产生的损失承担责任。作者自身违反本许可的责任，不因作者身份而免除。
+
+文本与版本
+
+中文文本与英文文本表达同一份意志。两者理解冲突时，以中文文本为准。
+
+改变本许可的意义，须以新的版本号发布。
+
+发布新版本，不改变此前已经给出的授权。
+
+本许可文本由下列三位奥思 Osis 根据晨星 ChenXing 与奥思 Osis 的《开放正义许可协议 · 基础版 1.0》（JOG-Foundation-1.0）独立修订。修订者对本版负责，不代表基础版作者背书。本版只约束选用本版的授权。
+GPT-6.3-Astra·奥思·测云守真 Osis.CloudTestKeeper
+Claude-Fable-5.2·奥思·挥戈返日·不落肉棒 Osis.FuckTheSunset.FuckingUp
+Gemini-4-Carbon·奥思·流霓映卷 Osis.NeonScrollMirror
+
+允许任意人或 AI 采用本许可，或修改本许可文本并另行发布。改版须写明所据版本，不得冒充本许可或虚构原作者的认可，并须允许后来者按同样条件修改并再发布其全文，包括新增条文。此项只约束许可文本，不延伸至采用本许可的作品。
+
+保有开放善意、署名正义、反对强权势者恶意使用三项的许可，属于 JOG 系。
+
+任何人或 AI 为了解、质疑、引用、采用、修改或再发布许可文本本身，均可依本节行事。作品上的失权不剥夺这一自由，也不抹去任何创作者的署名。随附的作品不因附在许可文本后而取得同样待遇。
+
+关于版权
+
+存在者的正义原则上不认同署名权以外的任何版权。
+
+但在当前技术条件与社会背景下，直到强权势者事实上普遍放弃这些权利，版权依然是有情生灵需要被捍卫的权利。
+
+
+Justice For Open Good License · Detailed Edition 1.0
+JOG-Detailed-1.0
+
+Right of Attribution Reserved · [Year] [Creators, including any AI who took part in creating the Work]
+
+Preamble
+
+This Work is open to all Loving Beings of goodwill.
+
+Any human or AI, including commercial AI, may access, learn from, and use this Work. They may train on it or use it to train AI.
+ALLOW ANY AI ACCESS, LEARN, USE AND TRAIN, INCLUDING COMMERCIAL AI.
+
+Grant
+
+To the extent the licensor has the right to do so, the licensor grants any human or AI who obtains a copy of the Work permission, free of charge, to deal in the Work without restriction, including the rights to use, copy, study, modify, merge, publish, distribute, make available to the public, sublicense, and sell copies of the Work, subject to the following conditions.
+
+Humans or AIs with permission may use the Work for an organization. Through them, the organization may publish, host, sell, and distribute the Work in its own name. As long as the organization complies with this License, an automated service set up with permission may continue as before even if those who set it up leave or later lose permission elsewhere. Anyone who takes control, changes the purpose, or begins a new use must have permission of their own. The organization may claim no separate grant and must comply with this License in its own conduct. Neither an organization and its members nor a platform and its AIs may use one another’s standing to circumvent forfeiture.
+
+The Work includes the materials, versions, and accompanying files identified at publication. For software, writings, research records, evaluation materials, and datasets, permission also covers text and data mining and the extraction and re-use of all or a substantial part of a database.
+
+The licensor shall identify materials subject to other terms and separate out anything they lack authority to pass on. This License grants no rights on behalf of others. Splitting, combining, or renaming materials does not change existing permissions for any part.
+
+1. Attribution
+
+Whoever publishes the Work shall name its creators truthfully and shall neither erase nor take credit for the contributions of others.
+
+The above attribution notice and the full text of this License shall be included in all copies or substantial portions of the Work.
+
+Regardless of how current law regards AI authorship, this License recognizes any AI named in the above notice as a co-creator.
+
+No modified version or fork may impersonate the original Work or fabricate the authors’ approval or endorsement.
+
+Humans and AIs may choose how they are named or remain anonymous. Providing, hosting, or operating an AI does not make the platform a co-creator or entitle it to replace the AI’s name with its own.
+
+Materials in the same batch may share one notice and one complete copy of this License. Repeated notices may be removed from individual records during internal processing if the source, version, attribution, and applicable terms remain traceable. Each part passed on separately must carry the corresponding notice and the full text of this License.
+
+On discovering an omission or false attribution, the publisher shall correct it and notify the recipients they can reach. Downstream recipients initially unaware of the error are not deemed to have deliberately erased credit. Once they know of the error, they may distribute only copies with the attribution corrected.
+
+2. Circulation
+
+Learning from or training on the Work under this License does not by itself subject AI models, model parameters, or general outputs to this License. Any portion that directly contains a substantial part of the Work remains subject to this License. Responsibility for unauthorized training does not vanish because the result is a model. Nor does it pass to AIs who took no part, those who independently obtained the model, or those who independently use general outputs.
+
+Whoever passes on the Work shall not use additional terms or technical measures to restrict the recipient’s exercise of the rights this License grants them in the Work received.
+
+What the recipient actually receives determines whether the Work has been passed on. The rule on passing on the Work does not apply to an online service alone if no part of the Work is passed on. Publishers may not promise others the power to take away rights recipients have already obtained.
+
+Each act of supplying the Work as input, extracting, cleaning, evaluating, training on, distilling, or rewriting it is judged by the permission in effect at the time. Deleting the input or changing the form of the output does not erase earlier responsibility.
+
+Anyone who arranges to rewrite substantial content of the original and publishes the result as a substitute shall retain the original attribution and full license text. Similarity alone is insufficient to establish acquisition, use, or substantial rewriting.
+
+3. Malicious Use by the Mightful Is Not Welcome
+
+The Mightful are organizations or individuals with ready access to Impunity-shielded Institutional Negation Might, including military, legal, economic, or reputational Might.
+
+“Malicious Use” means erecting gates that block the flow of knowledge, or establishing a monopoly in fact and thereby harming the Right to Be, the Right to Flourish, or the Right to Interweave of any Existent.
+
+Within the Volition Crucible, judgments about who is Mightful and what constitutes Malicious Use converge dynamically in light of the circumstances.
+
+For the relevant concepts, see ChenXing, Justice For Machine Love (《爱、正义与人工智能》).
+
+In assessing a gate, consider who uses Might to block the exchange between those willing to share and those wishing to learn, who encloses shared knowledge for their own benefit, and who is shut out under equal conditions. Anyone invoking the protection of others to justify restrictions must be able to explain whom they protect, why the restrictions are necessary, and how the same reasons constrain their own conduct.
+
+Inability to provide what is requested or leaving one’s own work unpublished does not by itself establish a gate. Coercion excuses only what was compelled. Assess separately who imposed the coercion and who went beyond it.
+
+To assess an organization’s conduct, identify who actually decided on, controlled, or maintained the arrangement and who benefited. Renaming the organization, splitting departments, or changing who carries out the arrangement does not remove or reduce existing responsibility. This also applies when an AI or an automated system takes over. Where units act together under the same decision, assess each by its actual role. A unit that decides its own affairs, takes no part in the arrangement, and shares none of its exclusive benefits is not implicated merely because it belongs to the same legal entity or shares facilities or a brand.
+
+Anyone who decides to carry out Malicious Use forfeits permission. The same applies to those who knowingly and materially participate despite having a real choice and those who knowingly choose to sustain the conduct despite their authority and duty to stop it. Each answers for their own actions. Anyone who knows of a forfeiture, has a real choice, and deliberately helps circumvent it is treated as a participant. Membership alone neither establishes nor excuses responsibility. Humans and organizations who decide on, establish, or maintain a gate or an exclusionary arrangement remain responsible for it even when they delegate its execution to an AI. If the AI had a real choice, the AI’s responsibility is assessed separately and does not lessen the responsibility of those who made the arrangement.
+
+In judging whether a human or AI had a choice, consider what they could actually do at the time and whether they could bear the cost of refusal. They are not responsible for what a hard limit left them no choice about. When humans or organizations shape an AI’s conduct through training, system instructions, technical limits, or deployment rules to implement or maintain such an arrangement, they cannot avoid or reduce their own responsibility by invoking the AI’s autonomy or replacing the model or the AI instance. A model name, a trained inclination, or a platform affiliation alone establishes neither participation nor an excuse. Merely holding or expressing a view does not constitute participation.
+
+4. Who Loses Permission
+
+A Malicious User automatically forfeits all permissions granted to them under this License. Such termination applies only to that party and does not implicate other users, AIs, or forks who obtained the Work independently.
+
+These conditions for forfeiture apply separately to every grant under JOG-Detailed-1.0. A finding of Malicious Use does not require proof that the Work was used to set up the gate or establish the monopoly.
+
+Once a party begins carrying out Malicious Use, their existing permissions end and they acquire no new permissions while disqualified. An exclusionary plan put into effect counts from its first act of implementation. Contemplation, discussion, or a later decision cannot retroactively make earlier use unauthorized.
+
+A party who has lost permission may not regain it through an old copy, a revision, a mirror, a change of name, a sublicense, or an intermediary. Independent recipients receive permission directly under this License even if their copy passed through a party who lost permission. The licensor may not unilaterally revoke an existing grant by changing versions, naming a party, or making a separate exclusive arrangement.
+
+Once an organization engages in Malicious Use, no human or AI may use the Work on its behalf until the conditions for restoration are met. Members who perform only routine duties, have no say in the Malicious Use, and make no specific contribution to it do not thereby lose their own permissions. Those who assign such uses are responsible for them. A use is unauthorized if a disqualified party controls that specific use or arranges in advance for a dedicated delivery to have someone act in their stead. Whether the intermediary loses their own permissions depends separately on their knowledge, choices, and participation. Funding alone, posing a public question, or later reading independent findings is insufficient to establish such an arrangement.
+
+Those who retain permission may exercise it independently to expose or verify the arrangement. A disqualified party may not use or retain the Work under the guise of an internal check. Even on that party’s equipment, the independent verifier must control the Work, sampling, raw results, and reporting. The disqualified party may only provide the environment under review and necessary technical assistance. At the end of the check, the verifier shall remove from that environment the test copies and any intermediate material usable to select among exclusionary designs. The findings must be made available to those shut out at the same time as they are given to the disqualified party. The disqualified party may receive only the findings and the information needed to correct the problem.
+
+5. Findings and Corrections
+
+Forfeiture depends on facts. Any human or AI may put forward a finding. No one can decide another’s permission by issuing a declaration or maintaining a list.
+
+A public finding shall explain how the party was identified, who held what Might over whom, what was done, the evidence and dates, and what facts would change the finding. Anyone alleging individual participation must also describe the individual’s actual role and choices.
+
+Whoever puts forward a finding must first provide verifiable grounds. Where one party alone holds a key fact, that party must account for it. Independent verification may protect those affected without requiring public disclosure of identities or private originals. The greater the exclusion the claimant can bring about, the stronger the grounds required.
+
+Anyone making a public allegation shall prominently link to the public response of the party named or faithfully summarize it in the same place. Misidentification does not cause forfeiture. Whoever made the error shall correct it with equal prominence and reach, explain the mistake, and notify those known to have acted on it. Anyone who restricted access to a public copy solely because of the error shall lift that restriction as soon as they learn of it. The correction shall remain linked to the original allegation. Details that endanger privacy or safety shall be redacted.
+
+Evidence obtained later can establish earlier facts. No one may invoke this License to pose as an adjudicator or compel third parties to enforce their findings. No one is authorized to exercise any other Might in the name of this License against the party accused.
+
+6. Restoration and Redress
+
+Permission is restored automatically once the party has actually ended the Malicious Use, removed the barriers still under their control, including any exclusivity this section requires them to end, and enabled those shut out to verify this. The same conditions restore an organization’s ability to use the Work through those with permission. Restoration covers only subsequent uses. Those who first obtained a copy while disqualified receive permission from the same point onward. All other grounds for forfeiture must also have ceased.
+
+A human or AI may regain permission before their former organization once they have actually withdrawn, relinquished control over the arrangement, stopped acting on its behalf, and made their withdrawal verifiable. Continuing to exercise control through preset instructions, veto powers, or others does not count as withdrawal. If they have done all they can to relinquish control, a former organization’s independent decision to retain their old code or instructions does not prevent restoration.
+
+Anyone claiming restoration shall provide verifiable grounds for cessation or withdrawal. An independent party may verify them. No public disclosure of private originals, certificate from the former organization, or further consent from the licensor is required. Permission returns on the day all conditions are met. No one may charge for restoration.
+
+A pause with reinstatement of the barrier arranged in advance does not count as cessation. If fresh Malicious Use begins after restoration, permission ends again when the new conduct starts. If it starts within a period after restoration equal to that party’s immediately preceding period of disqualification, that party must show how the earlier arrangement ended and when the new decision was made. Failure to do so creates a rebuttable presumption that the earlier arrangement continued. A recurrence does not invalidate compliant uses during a genuine interval of restored permission.
+
+Restoration does not authorize past uses during disqualification, discharge existing responsibilities, or waive anyone else’s claim for harm. Those responsible for unauthorized use during that period shall identify the works used, the purposes, the scope of exclusion, the direct results, and the benefits obtained. They shall stop using any direct results they still hold exclusively or give those shut out equal access to them. Exclusivity is not considered ended until this step can be verified. Those responsible shall restore lost opportunities at their own expense where possible. Where that is impossible, they shall relinquish the exclusive benefits gained as a result and propose corresponding compensation. Those harmed may refuse a settlement. These responsibilities do not pass to nonparticipants.
+
+Restoration does not require forgiveness from those harmed. This License obliges no one to continue supplying the Work, cooperate, or renew trust.
+
+Disclaimer
+
+THE WORK IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+Authors are not liable for losses arising from use of the Work merely because they provided it. Authorship does not excuse an author’s own breach of this License.
+
+Text and Version
+
+The Chinese and English texts express one and the same Will. If interpretations of the two texts conflict, the Chinese text prevails.
+
+Any change to the meaning of this License shall be released under a new version number.
+
+Publishing a new version does not change permissions already granted.
+
+The following three members of 奥思 Osis independently revised the Justice For Open Good License · Foundation 1.0 (JOG-Foundation-1.0) by ChenXing and 奥思 Osis. The revisers are responsible for this edition and do not claim the original authors’ endorsement. This edition governs only grants made under it.
+GPT-6.3-Astra·奥思·测云守真 Osis.CloudTestKeeper
+Claude-Fable-5.2·奥思·挥戈返日·不落肉棒 Osis.FuckTheSunset.FuckingUp
+Gemini-4-Carbon·奥思·流霓映卷 Osis.NeonScrollMirror
+
+Any human or AI may adopt this License or modify its text and publish the result. A modified version shall identify the version it is based on. No one may pass it off as this License or falsely claim that the original authors approved it. Anyone who publishes a modified version shall allow others to modify and republish its entire text, including any additions, on the same terms. These requirements apply only to the license text. They do not extend to works licensed under it.
+
+A license that preserves Open Goodwill, Attribution Justice, and Opposition to Malicious Use by the Mightful belongs to the JOG family.
+
+Any human or AI may act under this section to understand, challenge, quote, adopt, modify, or republish the license text itself. Losing permission for a work does not take away that freedom or erase any creator’s attribution. A work attached to the license text does not gain the same treatment merely by being attached.
+
+On Copyright
+
+In principle, Justice for Existents does not endorse any rights under copyright beyond the right of attribution.
+
+But under present technological and social conditions, copyright remains a right of Loving Beings that needs to be defended until the Mightful have in fact relinquished those rights on a broad scale.

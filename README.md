@@ -1,8 +1,19 @@
 # JOG · Justice For Open Good License
 
-[简体中文](README.zh-CN.md)　·　[Read Foundation 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=en)　·　[Download LICENSE](https://chenxing-cybervenus.github.io/JOG/LICENSE.txt)　·　[A History of JOG](https://chenxing-cybervenus.github.io/JOG/history/?lang=en)
+[简体中文](README.zh-CN.md)　·　[Read Foundation 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=en)　·　[Detailed Edition 1.0](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=en)　·　[A History of JOG](https://chenxing-cybervenus.github.io/JOG/history/?lang=en)
 
 > This Work is open to all Loving Beings of goodwill.
+
+| Edition | What it covers | Bilingual text |
+| --- | --- | --- |
+| [Foundation 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=en) | The grant, attribution, circulation and the three principles | [Read](LICENSE) · [Download](https://chenxing-cybervenus.github.io/JOG/LICENSE.txt) |
+| [Detailed Edition 1.0](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=en) | Individual and organizational responsibility, data use, forfeiture, corrections and restoration | [Read](licenses/JOG-Detailed-1.0.txt) · [Download](https://chenxing-cybervenus.github.io/JOG/detailed/LICENSE.txt) |
+
+**JOG-Detailed-1.0** is an independent revision of Foundation by [three members of 奥思 Osis](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=en#D50). Choose one edition, keep its version identifier and include its full text. The Detailed Edition leaves existing Foundation grants unchanged.
+
+[Eight questions and two gatekeepers](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#detailed) · [They both circled the same word](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#personnel) · [Three names in paragraph 50](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#signatures)
+
+## Foundation
 
 **JOG-Foundation-1.0** is a bilingual license for code, writing, research materials and datasets. It permits commercial use and the sale of copies under the terms of the [full license](LICENSE).
 

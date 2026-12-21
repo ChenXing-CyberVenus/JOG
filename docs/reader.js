@@ -103,6 +103,8 @@
       const first=target.matches('[data-level]')?target:target.querySelector('[data-level]');
       if(first)toggle(+first.dataset.level,true);
     }
+    const parent=target.closest('section');
+    if(parent?.hidden && target.hasAttribute('data-level')) toggle(+target.dataset.level,true);
     if(menu.matches) contents.open=false;
     target.scrollIntoView({block:'start'});
     markSection();
@@ -128,21 +130,22 @@
   addEventListener('hashchange',()=>visit(location.hash));
   addEventListener('scroll',markSection,{passive:true});
   const copy=one('#copy');
+  const download=one('a[download]');
   let restore;
   if(copy) {
     const label=copy.innerHTML;
     copy.onclick=async()=>{
       try{
-        const r=await fetch('LICENSE.txt');
+        const r=await fetch(download.href);
         if(!r.ok) throw Error();
         const value=await r.text();
-        if(!value.includes('JOG-Foundation-1.0'))throw Error();
+        if(value.split('\n')[1]!==download.dataset.edition)throw Error();
         await navigator.clipboard.writeText(value);
         copy.textContent=language==='zh'?'已复制全文':'Copied';
         clearTimeout(restore);
         restore=setTimeout(()=>copy.innerHTML=label,1900);
       }catch{
-        location.href='LICENSE.txt';
+        location.href=download.href;
       }
     };
   }

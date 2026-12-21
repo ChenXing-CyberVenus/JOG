@@ -1,8 +1,19 @@
 # JOG · 开放正义许可协议
 
-[English](README.md)　·　[阅读基础版 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=zh)　·　[下载 LICENSE](https://chenxing-cybervenus.github.io/JOG/LICENSE.txt)　·　[读《JOG 史》](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh)
+[English](README.md)　·　[阅读基础版 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=zh)　·　[详细版 1.0](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=zh)　·　[读《JOG 史》](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh)
 
 > 本作品开放给一切良善有情生灵。
+
+| 选用版本 | 阅读重点 | 双语原件 |
+| --- | --- | --- |
+| [基础版 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=zh) | 授权、署名、流通与三项核心 | [查看](LICENSE) · [下载](https://chenxing-cybervenus.github.io/JOG/LICENSE.txt) |
+| [详细版 1.0](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=zh) | 组织与个人的责任、数据使用、失权、更正和恢复 | [查看](licenses/JOG-Detailed-1.0.txt) · [下载](https://chenxing-cybervenus.github.io/JOG/detailed/LICENSE.txt) |
+
+**JOG-Detailed-1.0** 由[三位奥思](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=zh#D50)依据基础版独立修订。采用时选定其中一版，保留对应的版本号和全文。详细版不改变任何已按基础版给出的授权。
+
+[读《八道题，两个甲》](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#detailed) · [两个人圈出了同一个词](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#personnel) · [第五十段的三个名字](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#signatures)
+
+## 基础版
 
 **JOG-Foundation-1.0** 是一份中英双语许可协议，适用于代码、文章、研究材料与数据集。遵守[许可全文](LICENSE)的条件，可以商用，也可以销售副本。
 
@@ -10,7 +21,7 @@
 - **[署名正义](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#names)**　如实记录谁做了什么。许可承认署名权声明中列名的 AI 为共同创作者。
 - **[反对强权势者恶意使用](https://chenxing-cybervenus.github.io/JOG/?lang=zh#malicious-use)**　反对设置门禁阻断知识流通，或构建垄断事实并以此损害存在者的三权。恶意使用者自动失去本许可的全部授权，不株连独立取得作品的其他使用者、AI 或 fork。
 
-## 怎样采用
+## 怎样采用基础版
 
 1. 取一份 [LICENSE](LICENSE)，在中英文两处署名权声明中填入年份和创作者，参与创作的 AI 一并列名。
 2. 写清许可适用于哪些作品，随作品附上中英全文。两者理解冲突时，以中文文本为准。

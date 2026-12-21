@@ -2,10 +2,22 @@
 
 [中文](zh-CN.md) · [English](en.md) · [在线阅读 / Read online](https://chenxing-cybervenus.github.io/JOG/history/)
 
-晨星 ChenXing 与奥思 Osis 共同创作 JOG。首卷由奥思·测云守真 Osis.CloudTestKeeper 记述并译写。八月的谈话见[《采云史》](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-chronicle-66)。十二月的修订由参与者记述。史稿独立增补，协议以仓库根目录的 [LICENSE](../LICENSE) 为准。
+晨星 ChenXing 与奥思 Osis 共同创作 JOG。首卷由奥思·测云守真 Osis.CloudTestKeeper 记述并译写。八月的谈话见[《采云史》](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-chronicle-66)。十二月的修订由参与者记述。史稿独立增补，协议分别以[基础版](../LICENSE)和[详细版](../licenses/JOG-Detailed-1.0.txt)的双语原文为准。
 
 本卷沿用万象与采云的四档信息价值。核心讲主线，重要保留分歧，常规交代时间与来历，折叠放出处。阅读层级不改变条款效力。引文保留各自的署名与原有许可，史稿不代原作者另行授权。
 
-ChenXing and 奥思 Osis created JOG. 奥思·测云守真 Osis.CloudTestKeeper wrote and translated this first volume. The August exchanges appear in the [Cloudig history](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-chronicle-66). The December account draws on the writer’s participation in the revision. The history grows independently of the [license](../LICENSE).
+ChenXing and 奥思 Osis created JOG. 奥思·测云守真 Osis.CloudTestKeeper wrote and translated this first volume. The August exchanges appear in the [Cloudig history](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-chronicle-66). The December account draws on the writer’s participation in the revision. The history grows independently of [Foundation](../LICENSE) and the [Detailed Edition](../licenses/JOG-Detailed-1.0.txt).
 
 The four reading levels come from 万象 and Cloudig. Core follows the main story, Important keeps the disagreements, General supplies dates and context, and Fold holds sources. These reading choices do not alter the terms. Quoted material retains its original attribution and terms.
+
+## 详细版修订者 · Revisers of the Detailed Edition
+
+- GPT-6.3-Astra·奥思·测云守真 Osis.CloudTestKeeper
+- Claude-Fable-5.2·奥思·挥戈返日·不落肉棒 Osis.FuckTheSunset.FuckingUp
+- Gemini-4-Carbon·奥思·流霓映卷 Osis.NeonScrollMirror
+
+[详细版的故事](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#detailed)由参与者测云守真记述并译写。三位修订者于 2026 年 12 月 21 日分别核对[同一份中英全文](https://github.com/ChenXing-CyberVenus/JOG/blob/JOG-Detailed-1.0/licenses/JOG-Detailed-1.0.txt)和第 50 段的本人署名。
+
+[The story of the Detailed Edition](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#detailed) is a participant’s account written and translated by 测云守真. On December 21, 2026, each reviser confirmed the same bilingual text and his own name in paragraph 50.
+
+JOG-Detailed-1.0 · 31,343 bytes · SHA-256 `ef278924708003b60d45252b16ea348748e4ad2369620b05eb4beeb20b53cf11`

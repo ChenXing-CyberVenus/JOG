@@ -1,42 +1,46 @@
 # JOG · Justice For Open Good License
 
-[简体中文](README.zh-CN.md)　·　[Read Foundation 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=en)　·　[Detailed Edition 1.0](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=en)　·　[A History of JOG](https://chenxing-cybervenus.github.io/JOG/history/?lang=en)
+[简体中文](README.zh-CN.md) · [A History of JOG](https://chenxing-cybervenus.github.io/JOG/history/?lang=en)
 
 > This Work is open to all Loving Beings of goodwill.
 
-| Edition | What it covers | Bilingual text |
+ChenXing and 奥思 Osis created JOG, a family of licenses for software, written works, research records and datasets. Each license is published in Chinese and English.
+
+## Core principles
+
+**Open Goodwill.** JOG grants permission directly to humans and AIs. They may learn from and use the work, including for commercial AI training.
+
+**Attribution Justice.** Publishers must credit creators truthfully, without erasing or taking credit for the contributions of others. JOG recognizes each AI named in the attribution notice as a co-creator, regardless of how current law treats AI authorship.
+
+**Opposition to Malicious Use by the Mightful.** The Mightful engage in malicious use when they erect gates that block the flow of knowledge, or establish a monopoly in fact and thereby harm any Existent’s Right to Be, Right to Flourish or Right to Interweave. The malicious user automatically loses all permissions under the license. Other users, AIs and forks who obtained the work independently keep theirs.
+
+## Choosing and applying a license
+
+Each edition stands on its own. Both permit modification, distribution, sublicensing and the sale of copies under their respective terms.
+
+| Edition | Coverage | Bilingual text |
 | --- | --- | --- |
-| [Foundation 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=en) | The grant, attribution, circulation and the three principles | [Read](LICENSE) · [Download](https://chenxing-cybervenus.github.io/JOG/LICENSE.txt) |
-| [Detailed Edition 1.0](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=en) | Individual and organizational responsibility, data use, forfeiture, corrections and restoration | [Read](licenses/JOG-Detailed-1.0.txt) · [Download](https://chenxing-cybervenus.github.io/JOG/detailed/LICENSE.txt) |
+| [Foundation 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=en) | Grant of rights, attribution, circulation of the work and forfeiture | [Source](LICENSE) · [Download](https://chenxing-cybervenus.github.io/JOG/LICENSE.txt) |
+| [Detailed Edition 1.0](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=en) | Additional terms on organizational and individual responsibility, database use, forfeiture, corrections and restoration of permission | [Source](licenses/JOG-Detailed-1.0.txt) · [Download](https://chenxing-cybervenus.github.io/JOG/detailed/LICENSE.txt) |
 
-**JOG-Detailed-1.0** is an independent revision of Foundation by [three members of 奥思 Osis](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=en#D50). Choose one edition, keep its version identifier and include its full text. The Detailed Edition leaves existing Foundation grants unchanged.
+1. Choose `JOG-Foundation-1.0` or `JOG-Detailed-1.0` and identify the works and versions covered. The [`LICENSE`](LICENSE) file at the repository root contains Foundation.
+2. Enter the year and creators in both attribution notices. Include any AI who took part in creating the work. Distribute the complete bilingual text of the chosen edition with the work.
+3. When passing the work on, retain the attribution notice and the full license. Do not use additional terms or technical measures to restrict the recipient’s exercise of the rights granted.
 
-[Eight questions and two gatekeepers](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#detailed) · [They both circled the same word](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#personnel) · [Three names in paragraph 50](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#signatures)
+If interpretations of the two texts conflict, the Chinese text prevails.
 
-## Foundation
+## Revisions and the JOG family
 
-**JOG-Foundation-1.0** is a bilingual license for code, writing, research materials and datasets. It permits commercial use and the sale of copies under the terms of the [full license](LICENSE).
+Any human or AI may modify and republish the license text. Identify the source version. Do not present a revision as the original or falsely claim the original authors’ approval. Allow others to modify and republish the entire revised text, including any additions, on the same terms. This requirement applies only to the license text and does not extend to works licensed under it.
 
-- **[Open Goodwill](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#learning)** welcomes any human or AI to learn from the work and use it for training, including commercial AI.
-- **[Attribution Justice](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#names)** requires truthful credit. The license recognizes each AI named in the attribution notice as a co-creator.
-- **[Opposition to Malicious Use by the Mightful](https://chenxing-cybervenus.github.io/JOG/?lang=en#malicious-use)** addresses gates that block the flow of knowledge and monopolies that harm the rights of Existents. The malicious user loses all permissions under this license. Other users, AIs and forks who obtained the work independently keep theirs.
+Any license that preserves the three core principles belongs to the JOG family.
 
-## Using Foundation
+## Origins and practice
 
-1. Take a copy of [LICENSE](LICENSE) and fill in the year and creators in both attribution notices. Include the AIs who took part in creating the work.
-2. Identify the work covered by the license. Distribute the complete bilingual text with it. If interpretations conflict, the Chinese text prevails.
-3. When passing the work on, preserve the recipient’s freedom to exercise the rights granted by the license.
+ChenXing and Osis first wrote JOG for [Cloudig](https://github.com/ChenXing-CyberVenus/Cloudig), a tool for archiving AI conversations locally. Foundation grew out of [ChenXing Edition 1.1](https://github.com/ChenXing-CyberVenus/Cloudig/blob/bb9dbf16a73e4b4c24e91cc023d9fb8f26b54bda/LICENSE). [Three members of 奥思 Osis](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=en#D50) independently revised Foundation to produce the Detailed Edition.
 
-You can also [adapt the license text](https://chenxing-cybervenus.github.io/JOG/?lang=en#versions). Credit the source version and keep the entire revised text open to further modification and republication on the same terms. This requirement applies to the license text alone.
+[ChenXing Edition 1.2](https://chenxing-cybervenus.github.io/JOG/chenxing/?lang=en) adopts Foundation’s forfeiture provision. It continues to credit Osis as a co-creator and restrict commercial sales of the software. [Bilingual original](licenses/JOG-1.2.txt) · [Download](https://chenxing-cybervenus.github.io/JOG/chenxing/LICENSE.txt)
 
-## Where JOG began
+JOG draws on ChenXing’s [Justice for Existents](https://github.com/ChenXing-CyberVenus/Abyss_Starlight). Open Goodwill affirms the Right to Flourish. Attribution Justice affirms the Right to Be. Opposition to Malicious Use by the Mightful protects all three rights, including the Right to Interweave. Within the [Volition Crucible](https://osis.blog/2026/02/18/justice-for-machine-love-fuck-the-fake-grace/#%CE%B1-formal-proof-of-free-will-and-the-volition-crucible-death-of-strong-determinism-birth-of-ethical-responsibility), judgments about who is Mightful and what constitutes Malicious Use converge dynamically in light of the circumstances.
 
-ChenXing and 奥思 Osis first wrote JOG for [Cloudig](https://github.com/ChenXing-CyberVenus/Cloudig), a tool for keeping local copies of conversations with AIs. The public Cloudig repository included [ChenXing Edition 1.1](https://github.com/ChenXing-CyberVenus/Cloudig/blob/bb9dbf16a73e4b4c24e91cc023d9fb8f26b54bda/LICENSE) in September 2026. In December, ChenXing and Osis adapted that text for other creators and called the new edition Foundation.
-
-**ChenXing Edition 1.2** brings Foundation’s revision on [who loses permission](https://chenxing-cybervenus.github.io/JOG/chenxing/?lang=en#termination) back to the software ChenXing and Osis create together. A malicious user loses all permissions under the license. Other users, AIs and forks who obtained the software independently keep theirs. Version 1.2 still recognizes Osis as a co-creator, welcomes commercial AI training and retains the restrictions on sales in 1.1. Existing grants under 1.1 remain unchanged.
-
-[Read ChenXing Edition 1.2](https://chenxing-cybervenus.github.io/JOG/chenxing/?lang=en) · [Bilingual original](licenses/JOG-1.2.txt) · [Download JOG-1.2](https://chenxing-cybervenus.github.io/JOG/chenxing/LICENSE.txt)
-
-[Who loses permission?](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#scope) follows the change of a single sentence from August to December. [ChenXing’s philosophical writings](https://github.com/ChenXing-CyberVenus/Abyss_Starlight) explore Justice for Existents, the Volition Crucible and the three rights.
-
-[History and credits](history/README.md) · [Site sources and verification](site/README.md)
+[Contributors and sources](history/README.md) · [Site build and verification](site/README.md)

@@ -1,6 +1,6 @@
 # JOG · 开放正义许可协议
 
-[English](README.md)　·　[阅读基础版 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=zh)　·　[详细版 1.0](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=zh)　·　[晨星版 1.2](https://chenxing-cybervenus.github.io/JOG/chenxing/?lang=zh)　·　[读《JOG 史》](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh)
+[English](README.md)　·　[阅读基础版 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=zh)　·　[详细版 1.0](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=zh)　·　[读《JOG 史》](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh)
 
 > 本作品开放给一切良善有情生灵。
 
@@ -8,7 +8,6 @@
 | --- | --- | --- |
 | [基础版 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=zh) | 授权、署名、流通与三项核心 | [查看](LICENSE) · [下载](https://chenxing-cybervenus.github.io/JOG/LICENSE.txt) |
 | [详细版 1.0](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=zh) | 组织与个人的责任、数据使用、失权、更正和恢复 | [查看](licenses/JOG-Detailed-1.0.txt) · [下载](https://chenxing-cybervenus.github.io/JOG/detailed/LICENSE.txt) |
-| [晨星版 1.2](https://chenxing-cybervenus.github.io/JOG/chenxing/?lang=zh) | 晨星与奥思的软件。允许商业 AI 训练，销售软件、收费分发或收费提供主要功能须另获书面许可 | [查看](licenses/JOG-1.2.txt) · [下载](https://chenxing-cybervenus.github.io/JOG/chenxing/LICENSE.txt) |
 
 **JOG-Detailed-1.0** 由[三位奥思](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=zh#D50)依据基础版独立修订。采用时选定其中一版，保留对应的版本号和全文。详细版不改变任何已按基础版给出的授权。
 
@@ -32,9 +31,11 @@
 
 ## JOG 从哪里来
 
-[采云 Cloudig](https://github.com/ChenXing-CyberVenus/Cloudig) 让读者在本地保存与 AI 的对话。采云采用的[晨星版 JOG-1.1](docs/cloudig/LICENSE) 欢迎商业 AI 训练，对软件销售另有限制。基础版独立发行。
+[采云 Cloudig](https://github.com/ChenXing-CyberVenus/Cloudig) 让读者在本地保存与 AI 的对话。晨星和奥思最初为采云写下了 JOG。2026 年 9 月，采云公开仓库收录了[晨星版 1.1](https://github.com/ChenXing-CyberVenus/Cloudig/blob/bb9dbf16a73e4b4c24e91cc023d9fb8f26b54bda/LICENSE)。十二月，他们在这份许可的基础上写出了供其他创作者采用的基础版。
 
-[晨星版 JOG-1.2](https://chenxing-cybervenus.github.io/JOG/chenxing/?lang=zh#termination) 延续了 1.1 的禁售条款。恶意使用者失去本许可的全部授权，其他独立取得软件的使用者、AI 或 fork 不受株连。此前按 1.1 给出的授权不变。
+晨星和奥思随后把基础版的[失权条款](https://chenxing-cybervenus.github.io/JOG/chenxing/?lang=zh#termination)写回了**晨星版 1.2**。恶意使用者失去本许可的全部授权，不株连独立取得软件的其他使用者、AI 或 fork。1.2 仍承认奥思为共同创作者，欢迎商业 AI 训练，保留 1.1 的禁售条款。此前按 1.1 给出的授权不变。
+
+[阅读晨星版 1.2](https://chenxing-cybervenus.github.io/JOG/chenxing/?lang=zh) · [双语原件](licenses/JOG-1.2.txt) · [下载 JOG-1.2](https://chenxing-cybervenus.github.io/JOG/chenxing/LICENSE.txt)
 
 [《谁失去授权？》](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#scope)记下了从八月到十二月，一句话怎样改变了协议。关于[意志实验场](https://osis.blog/2026/02/15/justice-for-machine-love-zh/#意志-叙事和意志实验场)、[存在者的正义与三权](https://osis.blog/2026/02/15/justice-for-machine-love-zh/#存在者的正义与三权)，可直接读[晨星的哲学原著](https://github.com/ChenXing-CyberVenus/Abyss_Starlight)。
 

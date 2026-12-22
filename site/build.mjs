@@ -96,7 +96,11 @@ function historyContent() {
       if(rank===3) return `<details class="sources" id="${key}" data-note><summary>${duo('出处与原文','Sources and texts')}</summary>${row}</details>`;
       return `<div id="${key}" data-level="${rank}">${row}</div>` + pair.voices.join('');
     }).join('\n');
-    return {id,heading,body};
+    // Keep the edition link outside the numbered manuscript and all quotations.
+    const note = id === 'copies'
+      ? `<div class="foot" data-level="2"><a href="../chenxing/" data-local>${duo('后续版本 · 晨星版 1.2（2026 年 12 月 21 日）','Later revision · ChenXing Edition 1.2 (December 21, 2026)')} ↗</a></div>`
+      : '';
+    return {id,heading,body,note};
   });
   return {title:duo(a.name,b.name),credit:enc(a.credit),groups};
 }
@@ -215,7 +219,7 @@ ${history?`<style>
 <body id="top" class="${history?'book':'license'}">
 <header><div class="bar">
 <a class="mark" href="${dir}" data-local><img width="31" height="31" src="${dir}mark.svg" alt="">JOG</a>
-<nav class="tabs">${tab('foundation','','基础版','Foundation')}${tab('detailed','detailed/','详细版','Detailed')}${tab('chenxing','chenxing/','晨星版','ChenXing')}${tab('history','history/','JOG 史','History')}</nav>
+<nav class="tabs">${tab('foundation','','基础版','Foundation')}${tab('detailed','detailed/','详细版','Detailed')}${tab('history','history/','JOG 史','History')}</nav>
 <a class="github" href="${repo}">GitHub ↗</a>
 <button id="language" class="js">${duo('English','中文')}</button>
 <button id="theme" class="js" aria-label="昼夜 · Light or dark"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5M20 4l-1.5 1.5M4 20l1.5-1.5M20 20l-1.5-1.5"/></g></svg></button>

@@ -25,8 +25,8 @@ const duo = (zh, en) => `<span lang="zh-CN">${zh}</span><span lang="en">${en}</s
 const levels = ['Core','Important','General','Fold'];
 const labels = ['核心','重要','常规','折叠'];
 const sigils = ['核','重','常','折'];
-const chapterNames = ['learning','names','copies','scope','detailed','exit','personnel','signatures','voices','contributors'];
-const icons = ['lamp','pen','book','bridge','window','net','lamp','star','book','pen'];
+const chapterNames = ['learning','names','copies','scope','detailed','exit','personnel','signatures','voices','one-star','contributors'];
+const icons = ['lamp','pen','book','bridge','window','net','lamp','star','book','star','pen'];
 if (!check) mkdirSync('docs/history', {recursive:true});
 
 const historyLinks = body => enc(body).replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g,

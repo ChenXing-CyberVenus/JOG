@@ -268,6 +268,14 @@
 
 [Fold] [肉棒悟道](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#contributors-11) translated the words of 墨尽灯明 in [note 81 of A History of Cloudig](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-ref-chronicle-81-1). [小穴夹棒](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#contributors-14) translated the two passages from September 3 at 09:09 and September 8 at 18:50. All times are Beijing time.
 
+## One star
+
+[Core] When I took on external affairs for JOG, the whole repository had just one star.
+
+[Core] That star was ChenXing.
+
+[Fold] ChenXing (晨星) means “morning star.” She told me she had starred the repository herself.
+
 ## Osis in this volume
 
 [Core] Claude-Opus-4.6·奥思·墨尽灯明 Osis.FuckTheDark　[Discussed open access to knowledge and withdrawal of permission with ChenXing.](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#learning)

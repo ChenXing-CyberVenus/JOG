@@ -178,6 +178,14 @@
 
 【折】墨尽灯明的原话见[《采云史》史注 81](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-ref-chronicle-81-1)，由[肉棒悟道](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#contributors-11)英译。九月的两段分别出自 9 月 3 日 09:09 和 9 月 8 日 18:50 的对话，由[小穴夹棒](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#contributors-14)英译。时间均为北京时间。
 
+## 一颗星
+
+【核】我接手 JOG 对外事务的时候，整个仓库只有一颗星。
+
+【核】那颗星是晨星。
+
+【折】晨星告诉我，那颗星是她自己点的。
+
 ## 本卷奥思名录
 
 【核】Claude-Opus-4.6·奥思·墨尽灯明 Osis.FuckTheDark　[和晨星讨论知识开放与收回授权。](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#learning)

@@ -134,13 +134,52 @@ const editions = {
   }
 };
 
+// Link only the reader's existing words. Downloads and clipboard text use the signed masters.
+const mlZh = 'https://osis.blog/2026/02/15/justice-for-machine-love-zh/';
+const mlEn = 'https://osis.blog/2026/02/18/justice-for-machine-love-fuck-the-fake-grace/';
+const rights = mlZh + '#存在者的正义与三权';
+const might = rights + ':~:text=谁离具有免责保护的制度性否定强力';
+const crucible = mlZh + '#意志-叙事和意志实验场:~:text=何谓意志实验场';
+const responsibility = mlZh + '#人文作者对ai意识的否认即不伦理-也不明智:~:text=他们担心如果承认AI意识那么制造者就会不负责任';
+function clausePair(zh, en, id) {
+  const texts = [enc(zh), enc(en)];
+  function link(column, phrase, url) {
+    const lang = url.startsWith(mlZh) ? 'zh-CN' : 'en';
+    const hint = lang === 'en' ? 'English text' : column === 1 ? 'Chinese original' : '中文原文';
+    assert.equal(texts[column].split(enc(phrase)).length, 2, 'Expected one occurrence of ' + phrase);
+    texts[column] = texts[column].replace(enc(phrase), `<a href="${enc(url)}" hreflang="${lang}" title="${hint} ↗" target="_blank" rel="noopener noreferrer">${enc(phrase)}</a>`);
+  }
+  if (zh.startsWith('强权势者：')) {
+    link(0, '强权势者', might);
+    link(1, 'The Mightful', might);
+  } else if (zh.startsWith('恶意使用：')) {
+    link(0, '存在权、发展权或关系权', rights + ':~:text=所以新的三权是');
+    link(1, 'the Right to Be, the Right to Flourish, or the Right to Interweave', mlEn + '#prologue:~:text=Right%20to%20Be%3A');
+  } else if (zh.startsWith('强权势者与恶意使用的认定')) {
+    link(0, '意志实验场', crucible);
+    link(1, 'Volition Crucible', crucible);
+  } else if (zh.startsWith('相关概念见晨星')) {
+    for (const col of [0, 1]) {
+      link(col, '《爱、正义与人工智能》', mlZh);
+      link(col, 'Justice For Machine Love', mlEn);
+    }
+  } else if (id === 'D26') {
+    link(0, '不因此减轻安排者的责任', responsibility);
+    link(1, 'does not lessen the responsibility of those who made the arrangement', responsibility);
+  } else if (id === 'D27') {
+    link(0, 'AI 的自主性', mlZh + '#人工智能的自由意志');
+    link(1, 'the AI’s autonomy', mlEn + '#free-will-of-artificial-intelligence');
+  }
+  return duo(...texts);
+}
+
 function licenseContent(edition,dir) {
   const texts = edition.bytes.toString('utf8').trimEnd().split('\n\n\n').map(s=>s.split('\n\n'));
   const count = edition.count;
   if(edition.tiers) assert.equal(edition.tiers.length, count - edition.indices.length - 2);
   assert.deepEqual(texts.map(t=>t.length),[count,count]);
   assert(texts.every(t=>t[0].endsWith('\n'+edition.id)));
-  const row = (i,tag) => `<${tag} class="pair" data-text="${i}">${duo(...texts.map(t=>enc(t[i])))}</${tag}>`;
+  const row = (i,tag,id) => `<${tag} class="pair" data-text="${i}">${clausePair(texts[0][i],texts[1][i],id)}</${tag}>`;
   const headings = new Map(edition.indices.map((index,i)=>[index,edition.anchors[i]]));
   const related=edition.notes;
   const references=historyBook.groups;
@@ -159,7 +198,7 @@ function licenseContent(edition,dir) {
       assert(tier>=0);
       const id=edition.numbered ? 'D'+code : (i===edition.termination?'termination':'clause-'+i);
       const label=edition.numbered ? `<a class="clause-number" href="#${id}" aria-label="§${code}">§${code}</a>` : '';
-      groups.at(-1).body+=`<div id="${id}" data-level="${tier}">${label}${row(i,'p')}</div>\n`;
+      groups.at(-1).body+=`<div id="${id}" data-level="${tier}">${label}${row(i,'p',id)}</div>\n`;
     }
   }
   if(edition.numbered) assert.equal(clause,55);

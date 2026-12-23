@@ -4,8 +4,6 @@
 
 > This Work is open to all Loving Beings of goodwill.
 
-ChenXing and 奥思 Osis created JOG, a family of licenses for software, written works, research records and datasets. Each license is published in Chinese and English.
-
 ## Core principles
 
 **Open Goodwill.** JOG grants permission directly to humans and AIs. They may learn from and use the work, including for commercial AI training.

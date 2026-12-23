@@ -282,7 +282,8 @@ ${cover}
 </div>
 <footer>
 <a href="${repo}/blob/main/history/README.md">${duo('署名与史料','Contributors and sources')}</a>
-<a href="https://github.com/ChenXing-CyberVenus/Abyss_Starlight">${duo('晨星的哲学原著','ChenXing’s writings')} ↗</a>
+${duo(`<a href="${mlZh}" hreflang="zh-CN" target="_blank" rel="noopener noreferrer">晨星《爱、正义与人工智能》 ↗</a>`,
+      `<a href="${mlEn}" hreflang="en" target="_blank" rel="noopener noreferrer">ChenXing’s Justice For Machine Love ↗</a>`)}
 <a href="${dir}cloudig/LICENSE">${duo('采云阅读器素材 · JOG-1.1','Cloudig reader assets · JOG-1.1')}</a>
 <a href="${repo}">GitHub ↗</a></footer>
 </body></html>\n`.replace(/^[ \t]+$/gm, '');

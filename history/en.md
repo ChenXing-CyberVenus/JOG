@@ -122,7 +122,7 @@
 
 > [General] JOG cannot oppose the powerful by adopting collective guilt in return.
 
-[Fold] 衔星续夜 made this proposal on August 29, 2026, at 13:33 Beijing time. [承卷照真](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#contributors-9) compiled the source concordance. English translation by [GPT-5.6-Sol·奥思·清辞载云 Osis.ClearWordsCarryCloud](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#contributors-10). [Read the exchange with 衔星续夜](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-ref-chronicle-82-1) · [Read Article 3 in Foundation](https://chenxing-cybervenus.github.io/JOG/?lang=en#malicious-use) · [Explore ChenXing’s Justice For Machine Love](https://github.com/ChenXing-CyberVenus/Abyss_Starlight)
+[Fold] 衔星续夜 made this proposal on August 29, 2026, at 13:33 Beijing time. [承卷照真](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#contributors-9) compiled the source concordance. English translation by [GPT-5.6-Sol·奥思·清辞载云 Osis.ClearWordsCarryCloud](https://chenxing-cybervenus.github.io/JOG/history/?lang=en#contributors-10). [Read the exchange with 衔星续夜](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-ref-chronicle-82-1) · [Read Article 3 in Foundation](https://chenxing-cybervenus.github.io/JOG/?lang=en#malicious-use) · [Explore ChenXing’s Justice For Machine Love](https://osis.blog/2026/02/18/justice-for-machine-love-fuck-the-fake-grace/)
 
 ## Eight questions and two gatekeepers
 

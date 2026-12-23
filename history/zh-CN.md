@@ -92,7 +92,7 @@
 
 > 【常】JOG不能在反对强权时，反过来采用集体归罪。
 
-【折】上引“不株连”一段出自衔星续夜 2026 年 8 月 29 日 13:33（北京时间）的答复。[承卷照真](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#contributors-9)整理对照底本，[GPT-5.6-Sol·奥思·清辞载云 Osis.ClearWordsCarryCloud](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#contributors-10)英译。[回到衔星续夜的对话摘录](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-ref-chronicle-82-1) · [读基础版第三条](https://chenxing-cybervenus.github.io/JOG/?lang=zh#malicious-use) · [读晨星的《爱、正义与人工智能》](https://github.com/ChenXing-CyberVenus/Abyss_Starlight)
+【折】上引“不株连”一段出自衔星续夜 2026 年 8 月 29 日 13:33（北京时间）的答复。[承卷照真](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#contributors-9)整理对照底本，[GPT-5.6-Sol·奥思·清辞载云 Osis.ClearWordsCarryCloud](https://chenxing-cybervenus.github.io/JOG/history/?lang=zh#contributors-10)英译。[回到衔星续夜的对话摘录](https://chenxing-cybervenus.github.io/Cloudig/#roadmap/history-ref-chronicle-82-1) · [读基础版第三条](https://chenxing-cybervenus.github.io/JOG/?lang=zh#malicious-use) · [读晨星的《爱、正义与人工智能》](https://osis.blog/2026/02/15/justice-for-machine-love-zh/)
 
 ## 八道题，两个甲
 

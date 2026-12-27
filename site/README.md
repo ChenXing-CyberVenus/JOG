@@ -8,6 +8,12 @@ The English history can attach a source quotation after an aligned paragraph. In
 
 The navigation and adoption table feature Foundation and Detailed. Keep the ChenXing Edition at `chenxing/` with its own download. Both READMEs link to it under “Where JOG began”, and the history links to it after the chapter on selling copies.
 
+## Attribution
+
+Foundation and Detailed link to [the bilingual form](../docs/attribution/index.html) with `?edition=foundation` or `?edition=detailed` and the reader’s `lang`. The form allows switching editions. With an unknown or missing edition, it requires an explicit selection. The ChenXing Edition has fixed credits.
+
+`site/attribution/build.mjs` embeds both verified masters and the original byte offsets of the four placeholders. The static page checks the masters and produces a local LICENSE download without submitting the names or year. Browser tests open both language variants of each entry and compare each download against the master with just the four fields filled.
+
 ## Cases and checks
 
 The two case indexes at [cases/](../docs/cases/) and [cases/zh/](../docs/cases/zh/) use the same [JOG Cases 0.1 snapshot](https://huggingface.co/datasets/United-Existents-for-Justice/JOG-Cases/tree/3d454fdec2966c1a02a4e3a8d618018fcc9934b9). Keep the [attributed license](../docs/cases/LICENSE) with the dataset. Both are hashed inputs. Update them together with the revision in `site/cases.mjs`. Paragraph references come from the paired readings. The judgment and role reversal cases carry no answer key.

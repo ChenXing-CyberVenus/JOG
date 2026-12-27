@@ -2,6 +2,7 @@
 // test-only clipboard sink. All resources, even on the HTTPS origin, are local.
 const {chromium}=require('playwright');
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const {buffer}=require('node:stream/consumers');
 const root=path.resolve(__dirname,'../docs');
 const origin='https://reader.invalid/JOG/';
 const entries=['','detailed/','chenxing/'];
@@ -52,6 +53,34 @@ if(process.env.TEST_BROWSER) browserOpts.executablePath=process.env.TEST_BROWSER
    await fetched();await page.waitForURL(origin+dir+'LICENSE.txt');
    assert.equal((await page.locator('body').textContent()).replace(/\r\n/g,'\n'),text.replace(/\r\n/g,'\n'));
    console.log(dir||'foundation/','copy and clipboard fallback OK');
+  }
+  const attribution='.tools a[data-attribution]';
+  for(const lang of ['zh','en']){
+   for(const dir of ['chenxing/','history/']){
+    await page.goto(origin+dir+'?lang='+lang);
+    assert.equal(await page.locator('a[data-attribution]').count(),0);
+   }
+   for(const [dir,edition,master] of [['','Foundation','LICENSE'],['detailed/','Detailed','licenses/JOG-Detailed-1.0.txt']]){
+    await page.goto(origin+dir+'?lang='+lang);
+    await page.locator(attribution).click();
+    await page.waitForURL(u=>u.pathname==='/JOG/attribution/'&&u.searchParams.get('edition')===edition.toLowerCase()&&u.searchParams.get('lang')===lang);
+    assert.equal((await page.locator('html').getAttribute('lang')).split('-')[0],lang);
+    assert.equal(await page.locator('input[name=edition]:checked').inputValue(),edition);
+    const zh='示例作者、AI 甲',en=lang==='zh'?zh:'Example Author & AI A';
+    await page.locator('#year').fill('2026');
+    await page.locator('#zh').fill(zh);
+    if(lang==='zh')await page.locator('#same').check();
+    else await page.locator('#en').fill(en);
+    const pending=page.waitForEvent('download');
+    await page.locator('#download').click();
+    const file=await pending;
+    assert.equal(file.suggestedFilename(),'LICENSE');
+    const expected=fs.readFileSync(path.resolve(__dirname,'..',master),'utf8')
+     .replace('[年份]','2026').replace('[创作者；参与创作的 AI 一并列名]',zh)
+     .replace('[Year]','2026').replace('[Creators, including any AI who took part in creating the Work]',en);
+    assert((await buffer(await file.createReadStream())).equals(Buffer.from(expected)),edition+' '+lang+' LICENSE byte mismatch');
+    console.log(edition,lang,'attribution and LICENSE download OK');
+   }
   }
   await page.goto(origin+'detailed/?lang=en');
   const toc=page.locator('.toc a[href="#loss"]');

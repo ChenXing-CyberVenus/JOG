@@ -10,7 +10,8 @@
 :root[data-theme=star-night]{color-scheme:dark;--paper:#292534;--bg:#1e1d29;--ink:#f0e2d2;--light:#d2c2bf;--line:#544154;--accent:#f8ba92;--gold:#e7b77a;--wash:#403043}
 [hidden],html:not(.active) .js,:root[data-theme=star-night] .moon,:root[data-theme=dawn] .sun{display:none!important}
 :root[data-lang=en] span[lang=zh-CN],:root[data-lang=zh] span[lang=en]{display:none}
-:root[data-compare=yes] main span[lang]{display:block}
+/* Compare the texts, while controls keep the reader's selected language. */
+:root[data-compare=yes] main :where(.front h1,.notice,.reading,.history-frontispiece) span[lang]{display:block}
 :root[data-compare=yes] main .pair{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 :root[data-compare=yes] .layout{max-width:1540px}
 :root[data-compare=yes] main .reading{max-width:1260px}
@@ -71,8 +72,16 @@ main.history-document{background:linear-gradient(125deg, color-mix(in srgb,var(-
 .tools a{color:var(--paper);background:var(--accent)}
 .tools a:hover{background:var(--gold)}
 .tools button:hover{background:var(--wash)}
+.tools:has([data-attribution]){flex-wrap:wrap}
+.tools:has([data-attribution]) a[download]{background:transparent;color:var(--accent)}
+.tools:has([data-attribution]) a[download]:hover{background:var(--wash)}
+@media(max-width:565px){
+ .active .tools:has([data-attribution]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:340px;gap:9px;margin-inline:auto}
+ .tools:has([data-attribution]) :is(button,a){display:flex;align-items:center;justify-content:center;padding:10px 4px;gap:4px}
+ .tools [data-attribution]{grid-column:1/-1}
+}
 .notice{padding:16px 6%;text-align:center;font:15px/1.8 var(--ui);border-block:1px solid var(--line);color:var(--light)}
-.notice p{margin:0;white-space:pre-line}
+.notice p{margin:0;white-space:pre-line;text-wrap:balance}
 .reading{margin:auto;max-width:950px;padding:0 clamp(24px,7cqw,78px) 34px;font-size:18px;line-height:1.98}
 .article{padding:32px 0;border-bottom:1px solid var(--line)}
 .article h2,.history-chapter h2{font-size:clamp(22px,2.9cqw,29px);line-height:1.5;margin:0 0 18px;letter-spacing:.01em}

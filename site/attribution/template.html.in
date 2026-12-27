@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="为 JOG 基础版或详细版填写中英文署名，下载完整 LICENSE。Add bilingual attribution to JOG Foundation or Detailed and download the full license.">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="@@URL@@">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@@JS_HASH@@'; style-src 'sha256-@@CSS_HASH@@'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
+<link rel="icon" href="data:image/svg+xml;base64,@@ICON@@">
+<title>JOG · 双语署名</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../" lang="en">@@MARK@@<strong>JOG</strong></a>
+  <nav aria-label="显示设置" data-aria="Display settings">
+    <a href="../" id="reader">返回协议</a>
+    <button id="language" type="button" lang="en">English</button>
+    <button id="theme" type="button" aria-label="深色模式" data-aria="Dark mode" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="currentColor" d="M12 3.5a8.5 8.5 0 0 0 0 17z"/></svg>
+    </button>
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <h1 data-en="Bilingual attribution">双语署名</h1>
+    <p data-en="Check the edition and enter the creators’ names. Only the two attribution lines will change.">核对版本，填写创作者姓名。只有中英文两行署名会变动。</p>
+  </div>
+  <noscript>请启用 JavaScript，或下载原文手动填写。Enable JavaScript or download a template to fill in manually.
+    <a href="../LICENSE.txt" download="LICENSE">基础版 · Foundation</a>　<a href="../detailed/LICENSE.txt" download="LICENSE">详细版 · Detailed</a>
+  </noscript>
+  <div class="workspace">
+    <form id="form" autocomplete="off" novalidate>
+      <fieldset>
+        <legend data-en="License edition">协议版本</legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="edition" value="Foundation" required><span><b data-en="Foundation">基础版</b> <span>1.0</span></span></label>
+          <label class="choice"><input type="radio" name="edition" value="Detailed" required><span><b data-en="Detailed">详细版</b> <span>1.0</span></span></label>
+        </div>
+      </fieldset>
+      <div class="field year">
+        <label for="year" data-en="Year">年份</label>
+        <input id="year" name="year" type="text" inputmode="numeric" pattern="[0-9]{4}" required autocomplete="off" placeholder="YYYY" aria-describedby="year-note">
+        <small id="year-note" data-en="Four digits">四位数字</small>
+      </div>
+      <div class="field">
+        <label for="zh" data-en="Creators on the Chinese line">创作者署名 · 中文行</label>
+        <input type="text" id="zh" name="zh" autocomplete="off" spellcheck="false" aria-describedby="hint" required dir="auto">
+        <small id="hint" data-en="List all creators, including any AI who took part.">请列出所有创作者，包括参与创作的 AI。</small>
+      </div>
+      <div class="field">
+        <label for="en" data-en="Creators on the English line">创作者署名 · 英文行</label>
+        <input type="text" id="en" name="en" autocomplete="off" spellcheck="false" required dir="auto">
+        <label class="mirror"><input type="checkbox" id="same"><span data-en="Use the same names on both lines">英文行沿用中文行署名</span></label>
+      </div>
+    </form>
+    <section class="sheet" aria-labelledby="proof">
+      <div class="sheet-top">
+        <h2 id="proof" data-en="Attribution preview">署名预览</h2>
+        <span id="edition"></span>
+      </div>
+      <div id="proof-lines">
+        <div><div class="tag" lang="zh-Hans">中文</div><p id="preview-zh" lang="zh-Hans"></p></div>
+        <div><div class="tag" lang="en">English</div><p id="preview-en" lang="en"></p></div>
+      </div>
+      <div class="actions">
+        <button id="download" type="button" disabled aria-describedby="status">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-en="Download full LICENSE">下载完整 LICENSE</span>
+        </button>
+        <div id="status" role="status" aria-atomic="true"></div>
+      </div>
+    </section>
+  </div>
+  <details id="full" hidden>
+    <summary><span data-en="Review the full license">查看协议全文</span><span id="code"></span></summary>
+    <pre tabindex="0" id="body" aria-label="双语协议全文" data-aria="Full bilingual license"></pre>
+  </details>
+</main>
+<footer>
+  <span data-en="Your browser creates the file locally. This page does not store or send your entries.">文件由浏览器在本地生成。本页不保存、不发送填写内容。</span>
+  <span class="edition-info" lang="en">JOG · ChenXing &amp; Osis</span>
+</footer>
+<script>@@JS@@</script>
+</body>
+</html>

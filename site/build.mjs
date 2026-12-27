@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import {casesPage, clauses} from './cases.mjs';
+import {attributionPage} from './attribution/build.mjs';
 import { ornament } from '../docs/cloudig/history-ornaments.js';
 
 process.chdir(fileURLToPath(new URL('../', import.meta.url)));
@@ -293,10 +294,12 @@ function generate(kind) {
   const levelsUI=levels.map((l,i)=>`<button data-rank="${i}" aria-pressed="${i<3}" type="button"><img width="24" height="26" src="${dir}cloudig/InfoValue-${l}${i===3?'-Grey':''}.svg" alt="">${duo(labels[i],l)}</button>`).join('');
   const title=titleOf(kind);
   const findCases=duo(`<a href="${dir}cases/zh/" data-cases>查找案例</a>`,`<a href="${dir}cases/" data-cases>Case index</a>`);
+  const attribution=kind==='foundation'||kind==='detailed'
+    ?`<a href="${dir}attribution/?edition=${kind}" data-local data-attribution class="js">${duo('填写署名','Add attribution')}</a>`:'';
   const cover=history?`<div class="history-frontispiece"><div class="history-kicker">${duo('第一卷　·　八月到十二月','VOLUME I　·　AUGUST TO DECEMBER')}</div>
   <h1>${book.title}</h1><div class="history-dedication">${book.credit}<br><a href="#contributors">${duo('本卷奥思名录','Osis in this volume')}</a></div>
   <figure class="history-art"><img class="history-art-dawn" src="../cloudig/history-dawn.png" alt=""><img class="history-art-night" src="../cloudig/history-night.png" alt=""></figure></div>`
-  :`<div class="front">${ornament('book')}${book.title}<div class="tools"><button id="copy" class="js">${duo('复制双语全文','Copy both texts')}</button><a href="LICENSE.txt" download="LICENSE" data-edition="${edition.id}">${saveIcon}${duo('下载 LICENSE','Download LICENSE')}</a></div></div>
+  :`<div class="front">${ornament('book')}${book.title}<div class="tools"><button id="copy" class="js">${duo('复制双语全文','Copy both texts')}</button><a href="LICENSE.txt" download="LICENSE" data-edition="${edition.id}">${saveIcon}${duo('下载 LICENSE','Download LICENSE')}</a>${attribution}</div></div>
   <div class="notice">${book.notice}</div>`;
   return `<!doctype html>
 <html lang="zh-CN" data-theme="dawn">
@@ -322,7 +325,7 @@ ${history?`<style>
 </style>
 `:''}<link rel="icon" href="${dir}mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${dir}cloudig/history.css">
-<link rel="stylesheet" href="${dir}reader.css?v=6">
+<link rel="stylesheet" href="${dir}reader.css?v=7">
 <script src="${dir}reader.js?v=4" defer></script>
 </head>
 <body id="top" class="${history?'book':'license'}">
@@ -372,6 +375,8 @@ for(const [kind,edition] of Object.entries(editions)) {
 }
 emitCitations('history','docs/history/');
 emit('docs/history/index.html',generate('history'));
+if(!check) mkdirSync('docs/attribution',{recursive:true});
+emit('docs/attribution/index.html',attributionPage(editions,origin));
 if(!check) mkdirSync('docs/cases/zh',{recursive:true});
 for (const lang of ['en','zh']){
   emit('docs/cases/'+(lang==='zh'?'zh/':'')+'index.html',casesPage({lang,origin,enc,ornament}));
@@ -381,6 +386,7 @@ emit('docs/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 ${Object.keys(works).map(k => '  <url><loc>'+webURL(k)+'</loc></url>').join('\n')}
   <url><loc>${origin}cases/</loc></url>
   <url><loc>${origin}cases/zh/</loc></url>
+  <url><loc>${origin}attribution/</loc></url>
 </urlset>
 `);
 console.log(check ? 'Verified all licenses and history' : 'Built all licenses and history', digest, detailedHash, chenxingHash);

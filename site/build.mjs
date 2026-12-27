@@ -208,6 +208,41 @@ function licenseContent(edition,dir) {
 
 const linkIcon='<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2M14 11a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2"/></svg>';
 const saveIcon='<svg width="16" height="16" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>';
+// Reading options are views of the same bilingual work. Cite its permanent URL.
+const origin = 'https://chenxing-cybervenus.github.io/JOG/';
+const works = {
+  foundation: '开放正义许可协议基础版。允许商业 AI 训练，要求如实署名，禁止转交时加限。 JOG Foundation covers AI training, attribution and circulation.',
+  detailed: '开放正义许可协议详细版。查阅数据集授权、责任认定、失权与恢复条款。 JOG Detailed covers datasets, responsibility, loss and restoration of permission.',
+  chenxing: '采云使用的晨星版许可，保留 AI 共同创作者署名与软件销售限制。 The ChenXing Edition covers AI co-creators and limits on selling copies of Cloudig.',
+  history: '晨星与奥思如何从采云出发，写下、讨论与修订开放正义许可协议。 How ChenXing and Osis wrote and revised JOG, with the original debates and credits.'
+};
+const webURL = kind => origin + (kind === 'foundation' ? '' : kind + '/');
+const hf = 'https://huggingface.co/spaces/United-Existents-for-Justice/';
+function metadata(kind, title) {
+  const url = webURL(kind);
+  const desc = works[kind];
+  const credit = kind === 'history' ? historyBook.credit.replace(/ · [0-9]{4}-[0-9]{2}-[0-9]{2}$/, '') :
+    kind === 'detailed' ? detailed.toString('utf8').split('\n').filter(line => line.includes('·奥思·') && line.includes(' Osis.')).slice(0,3).join(' · ') :
+    '晨星 ChenXing · 奥思 Osis';
+  const card = {'@context':'https://schema.org', '@type':'CreativeWork', name:title, url,
+    inLanguage:['zh-CN','en'], description:desc, creditText:credit};
+  if (editions[kind]) Object.assign(card,{identifier:editions[kind].id,
+    encoding:{'@type':'MediaObject',contentUrl:url+'LICENSE.txt',encodingFormat:'text/plain'}});
+  const image = origin + 'cloudig/history-dawn.png';
+  return `<link rel="canonical" href="${url}">
+<meta name="description" content="${enc(desc)}">
+<meta name="author" content="${enc(credit)}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="JOG · Justice For Open Good License">
+<meta property="og:title" content="${enc(title)}">
+<meta property="og:url" content="${url}">
+<meta property="og:description" content="${enc(desc)}">
+<meta property="og:image" content="${image}">
+<meta property="og:image:alt" content="采云史 · Cloudig history">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">${JSON.stringify(card).replaceAll('<','\\u003c')}</script>`;
+}
+
 function generate(kind) {
   const history=kind==='history';
   const dir=kind==='foundation'?'./':'../';
@@ -234,7 +269,7 @@ function generate(kind) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${title}</title>
-<meta name="description" content="${history?'晨星与奥思，从采云到 JOG。 How a license grew out of Cloudig.':kind==='chenxing'?'本软件开放给一切良善有情生灵。 This Software is open to all Loving Beings of goodwill.':'本作品开放给一切良善有情生灵。 This Work is open to all Loving Beings of goodwill.'}">
+${metadata(kind,title)}
 ${history?`<style>
 .history-dedication a{display:inline-block;margin-top:.45em}
 .history-prose .byline{border-top:1px solid var(--line);padding:1.1em 0}
@@ -281,6 +316,8 @@ ${cover}
 </main>
 </div>
 <footer>
+<a href="${hf}JOG-Reading-Room">${duo('合议阅读室','Reading Room')} ↗</a>
+<a href="${hf}JOG-Benchmark">${duo('36 个案例','36 case exercises')} ↗</a>
 <a href="${repo}/blob/main/history/README.md">${duo('署名与史料','Contributors and sources')}</a>
 ${duo(`<a href="${mlZh}" hreflang="zh-CN" target="_blank" rel="noopener noreferrer">晨星《爱、正义与人工智能》 ↗</a>`,
       `<a href="${mlEn}" hreflang="en" target="_blank" rel="noopener noreferrer">ChenXing’s Justice For Machine Love ↗</a>`)}
@@ -295,4 +332,9 @@ for(const [kind,edition] of Object.entries(editions)) {
   emit(dir+'index.html',generate(kind));
 }
 emit('docs/history/index.html',generate('history'));
+emit('docs/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${Object.keys(works).map(k => '  <url><loc>'+webURL(k)+'</loc></url>').join('\n')}
+</urlset>
+`);
 console.log(check ? 'Verified all licenses and history' : 'Built all licenses and history', digest, detailedHash, chenxingHash);

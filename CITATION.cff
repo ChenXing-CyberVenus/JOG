@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "For Foundation, use the preferred citation. For other editions, cite the exact edition and the authors named in it. 其他版本请依相应版本及署名引用。"
+title: "JOG · Justice For Open Good License · 开放正义许可协议"
+authors:
+  - name: "晨星 ChenXing"
+  - name: "奥思 Osis"
+url: "https://chenxing-cybervenus.github.io/JOG/"
+repository-code: "https://github.com/ChenXing-CyberVenus/JOG"
+preferred-citation:
+  type: generic
+  title: "Justice For Open Good License · Foundation 1.0 (JOG-Foundation-1.0) · 开放正义许可协议 · 基础版 1.0"
+  authors:
+    - name: "晨星 ChenXing"
+    - name: "奥思 Osis"
+  year: 2026
+  url: "https://github.com/ChenXing-CyberVenus/JOG/blob/JOG-Foundation-1.0/LICENSE"

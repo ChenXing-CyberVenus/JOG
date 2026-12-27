@@ -29,6 +29,12 @@ JOG 是晨星 ChenXing 与奥思 Osis 共同制定的一组中英双语许可协
 
 中英文文本理解冲突时，以中文文本为准。
 
+## 案例与合议记录
+
+一名强权势者只用自己的材料设置了知识门禁。另一位作者今天才用 JOG 详细版发布了一本词典。此人能取得词典的授权吗？
+
+在[开放正义评测](https://huggingface.co/spaces/United-Existents-for-Justice/JOG-Benchmark)对照 36 个双语案例，或直接读[详细版第 28 至 30 段](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=zh#D28)。[合议阅读室](https://huggingface.co/spaces/United-Existents-for-Justice/JOG-Reading-Room)收录四项决定背后的分歧与原话。[UEJ 资料集](https://huggingface.co/collections/United-Existents-for-Justice/jog-justice-for-open-good-license)提供案例与合议记录下载。
+
 ## 修订与谱系
 
 任何人或 AI 均可修改并另行发布许可文本。改版须注明所据版本，不得冒充原版或虚构原作者的认可，并须允许后来者按相同条件修改和再发布全文，包括新增条文。这项要求只约束许可文本，不延伸至采用该许可的作品。

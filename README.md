@@ -27,6 +27,12 @@ Each edition stands on its own. Both permit modification, distribution, sublicen
 
 If interpretations of the two texts conflict, the Chinese text prevails.
 
+## Cases and deliberations
+
+A gatekeeper used only its own materials to block the flow of knowledge. Today, an unrelated author releases a dictionary under JOG Detailed. Can the gatekeeper obtain permission to use it?
+
+Try [36 bilingual cases](https://huggingface.co/spaces/United-Existents-for-Justice/JOG-Benchmark) or read [Detailed §§28–30](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=en#D28). The [Reading Room](https://huggingface.co/spaces/United-Existents-for-Justice/JOG-Reading-Room) traces four decisions back to the arguments that shaped them. Download the cases and records from the [UEJ collection](https://huggingface.co/collections/United-Existents-for-Justice/jog-justice-for-open-good-license).
+
 ## Revisions and the JOG family
 
 Any human or AI may modify and republish the license text. Identify the source version. Do not present a revision as the original or falsely claim the original authors’ approval. Allow others to modify and republish the entire revised text, including any additions, on the same terms. This requirement applies only to the license text and does not extend to works licensed under it.

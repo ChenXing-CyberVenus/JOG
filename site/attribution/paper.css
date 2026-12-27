@@ -8,9 +8,12 @@
  --edge:#998795; --accent:#f8ba92; --accent-ink:#221e29; --wash:#403043; --dim:#463a4a; --dim-ink:#d8c9c9;
 }
 *{box-sizing:border-box}
+html:not(.interactive) :is(.workspace,.intro p,nav button),html.interactive #manual{display:none}
+#manual{line-height:2}
+#manual a{display:inline-block;margin:1em 1.25em 0 0}
 body{margin:0 auto;padding:0 clamp(18px,5vw,68px);max-width:1200px;color:var(--ink);background:var(--paper);font:16px/1.55 var(--sans)}
 header,footer,nav,.brand,.sheet-top,.choices,.choice,.mirror,.year,.actions button,summary{display:flex;align-items:center}
-header,footer,.sheet-top,summary{justify-content:space-between}
+header,footer,.sheet-top{justify-content:space-between}
 header{padding:18px 0;border-bottom:1px solid var(--line);gap:8px}
 a{color:var(--accent);text-underline-offset:4px}
 .brand{gap:9px;text-decoration:none;font:26px/1 Georgia,serif;letter-spacing:.055em}
@@ -25,7 +28,7 @@ nav{font-size:15px;color:var(--accent)}
 nav button:hover{background:var(--wash);border-radius:5px}
 svg{display:block;width:20px;height:20px}
 .intro{margin:clamp(28px,4vw,52px) 0 32px}
-h1,h2,p,fieldset,legend,pre{margin:0}
+h1,h2,p,fieldset,legend,textarea{margin:0}
 h1{font:600 clamp(29px,3.7vw,42px)/1.25 var(--serif);color:var(--accent)}
 .intro p{color:var(--muted);margin-top:12px;text-wrap:balance}
 .workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5.4vw,82px);align-items:stretch}
@@ -57,9 +60,17 @@ small{display:block;margin-top:7px}
 #proof-lines [lang=zh-Hans] p,#preview-zh{font-size:18px}
 #proof-lines .blank{color:var(--muted);font-size:.93em}
 .actions{margin-top:auto}
-.actions button{justify-content:center;gap:10px;background:var(--accent);color:var(--accent-ink);width:100%;border-radius:5px;font-weight:600;padding:13px 10px}
-.actions button:disabled{cursor:default;background:var(--dim);color:var(--dim-ink)}
-.actions button:enabled:hover{filter:brightness(1.08)}
+.buttons,.snippet-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.buttons button,#copy-readme{justify-content:center;gap:8px;border:1px solid var(--accent);border-radius:5px;color:var(--accent);font-size:15px;font-weight:600;padding:11px 8px}
+.buttons button{flex:1 0 max-content}
+.buttons #download{background:var(--accent);color:var(--accent-ink)}
+.buttons button:enabled:hover,#copy-readme:enabled:hover{background:var(--wash)}
+.buttons #download:enabled:hover{background:var(--accent);filter:brightness(1.08)}
+.buttons button:disabled,.buttons #download:disabled,#copy-readme:disabled{cursor:default;background:var(--dim);color:var(--dim-ink);border-color:transparent}
+#copy-readme{padding-inline:16px}
+.snippet-actions{margin-top:14px}
+.snippet-actions small{margin:0}
+#snippet{font:14px/1.65 ui-monospace,Consolas,monospace;padding:16px;margin:14px 0;field-sizing:content;min-height:7em}
 #status{text-align:center;margin-top:10px}
 details{border-top:1px solid var(--line);margin-top:26px}
 summary{color:var(--accent);font-size:15px;gap:12px;padding:17px 0;list-style:none}
@@ -67,9 +78,10 @@ summary::-webkit-details-marker{display:none}
 summary::before{content:"+";font-size:22px;line-height:1}
 details[open] summary::before{content:"−"}
 #code{margin-left:auto}
-pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:60vh;overflow:auto;padding:1.5em;background:var(--sheet);border:1px solid var(--line);font:16px/1.7 var(--serif)}
+textarea{width:100%;resize:vertical;color:inherit;white-space:pre-wrap;overflow-wrap:anywhere;max-height:60vh;overflow:auto;padding:1.5em;background:var(--sheet);border:1px solid var(--line);font:16px/1.7 var(--serif)}
 footer{margin:30px 0 18px;gap:11px 24px;padding-top:18px;border-top:1px solid var(--line);flex-wrap:wrap}
 details:not([hidden])+*{margin-top:0}
+details[open]+details{margin-top:20px}
 .edition-info{color:var(--accent);font-weight:550}
 @media(max-width:840px){
  body{max-width:660px}
@@ -92,7 +104,7 @@ details:not([hidden])+*{margin-top:0}
  .year input[type=text]{width:6.2em}
  #code{font-size:12px}
  #proof-lines p{font-size:17px}
- pre{padding:14px}
+ textarea{padding:14px}
 }
 @media(max-width:370px){.brand svg{display:none}.choices{flex-wrap:wrap}.choice{min-width:100%}#code{display:none}}
 @media(forced-colors:active){.choice:has(:checked){outline:2px solid Highlight}.actions button{border:1px solid ButtonText}}

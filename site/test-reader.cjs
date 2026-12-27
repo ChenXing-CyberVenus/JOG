@@ -68,9 +68,18 @@ if(process.env.TEST_BROWSER) browserOpts.executablePath=process.env.TEST_BROWSER
     assert.equal(await page.locator('input[name=edition]:checked').inputValue(),edition);
     const zh='示例作者、AI 甲',en=lang==='zh'?zh:'Example Author & AI A';
     await page.locator('#year').fill('2026');
+    await page.locator('#zh').fill('\u200b\u200d');
+    await page.locator('#en').fill(en);
+    assert(await page.locator('#download').isDisabled());
     await page.locator('#zh').fill(zh);
     if(lang==='zh')await page.locator('#same').check();
-    else await page.locator('#en').fill(en);
+    await page.locator('#readme summary').click();
+    await page.locator('#scope').fill('data/ v1.2 [sample] <a>');
+    await page.locator('#copy-readme').click();
+    const note=await page.evaluate(()=>window.written);
+    assert(note.includes('JOG-'+edition+'-1.0') && note.includes('[LICENSE](./LICENSE)'));
+    assert(note.includes('/JOG/'+dir+'?lang='+lang) && note.includes('data/ v1.2'));
+    assert(!note.includes('<a>')&&!page.url().includes('sample'));
     const pending=page.waitForEvent('download');
     await page.locator('#download').click();
     const file=await pending;
@@ -79,7 +88,13 @@ if(process.env.TEST_BROWSER) browserOpts.executablePath=process.env.TEST_BROWSER
      .replace('[年份]','2026').replace('[创作者；参与创作的 AI 一并列名]',zh)
      .replace('[Year]','2026').replace('[Creators, including any AI who took part in creating the Work]',en);
     assert((await buffer(await file.createReadStream())).equals(Buffer.from(expected)),edition+' '+lang+' LICENSE byte mismatch');
-    console.log(edition,lang,'attribution and LICENSE download OK');
+    await page.locator('#copy-license').click();
+    assert.equal(await page.evaluate(()=>window.written),expected);
+    await page.evaluate(()=>window.deny=true);
+    await page.locator('#copy-license').click();
+    await page.locator('#body').waitFor();
+    assert.equal(await page.locator('#body').evaluate(t=>t.value.slice(t.selectionStart,t.selectionEnd)),expected);
+    console.log(edition,lang,'attribution, README, download and copy OK');
    }
   }
   await page.goto(origin+'detailed/?lang=en');
@@ -101,6 +116,11 @@ if(process.env.TEST_BROWSER) browserOpts.executablePath=process.env.TEST_BROWSER
   }
   for(const js of [false,true]){
    const p=await reader(js,390);
+   if(!js){
+    await p.goto(origin+'attribution/');
+    assert(!(await p.locator('#form').isVisible()));
+    assert.equal(await p.locator('#manual a:visible').count(),2);
+   }
    await p.goto(origin+'detailed/?lang=en#D29');
    await p.waitForFunction(()=>{
     const e=document.querySelector('#D29'),r=e.getBoundingClientRect();

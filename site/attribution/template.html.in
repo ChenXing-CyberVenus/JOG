@@ -26,11 +26,13 @@
 <main>
   <div class="intro">
     <h1 data-en="Bilingual attribution">双语署名</h1>
-    <p data-en="Check the edition and enter the creators’ names. Only the two attribution lines will change.">核对版本，填写创作者姓名。只有中英文两行署名会变动。</p>
+    <p data-en="Create a new LICENSE from the selected edition. If you already have one, compare the files and keep existing credits and terms.">本页用所选版本生成新的 LICENSE。项目已有许可文件时，请先比对，保留原有署名和许可条款。</p>
   </div>
-  <noscript>请启用 JavaScript，或下载原文手动填写。Enable JavaScript or download a template to fill in manually.
+  <div id="manual">
+    <p>请启用 JavaScript，或下载原文手动填写。</p>
+    <p lang="en">Enable JavaScript or download a template to fill in manually.</p>
     <a href="../LICENSE.txt" download="LICENSE">基础版 · Foundation</a>　<a href="../detailed/LICENSE.txt" download="LICENSE">详细版 · Detailed</a>
-  </noscript>
+  </div>
   <div class="workspace">
     <form id="form" autocomplete="off" novalidate>
       <fieldset>
@@ -66,17 +68,31 @@
         <div><div class="tag" lang="en">English</div><p id="preview-en" lang="en"></p></div>
       </div>
       <div class="actions">
-        <button id="download" type="button" disabled aria-describedby="status">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span data-en="Download full LICENSE">下载完整 LICENSE</span>
-        </button>
+        <div class="buttons">
+          <button id="copy-license" type="button" disabled aria-describedby="status" data-en="Copy full text">复制署名后全文</button>
+          <button id="download" type="button" disabled aria-describedby="status">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-en="Download LICENSE">下载 LICENSE</span>
+          </button>
+        </div>
         <div id="status" role="status" aria-atomic="true"></div>
       </div>
     </section>
   </div>
   <details id="full" hidden>
     <summary><span data-en="Review the full license">查看协议全文</span><span id="code"></span></summary>
-    <pre tabindex="0" id="body" aria-label="双语协议全文" data-aria="Full bilingual license"></pre>
+    <textarea readonly spellcheck="false" rows="18" id="body" aria-label="双语协议全文" data-aria="Full bilingual license"></textarea>
+  </details>
+  <details id="readme" hidden>
+    <summary data-en="Add a license note to your README">在 README 中说明许可范围</summary>
+    <label for="scope" data-en="Covered materials and versions">适用的材料和版本</label>
+    <input type="text" id="scope" autocomplete="off" spellcheck="false" dir="auto" aria-describedby="scope-note">
+    <small id="scope-note" data-en="For example, the data/ folder in v1.0, excluding third-party files. Keep LICENSE beside the README. This note does not change LICENSE.">例如，v1.0 中的 data/ 目录，第三方文件除外。请把 LICENSE 和 README 放在同一目录。此说明不会写入 LICENSE。</small>
+    <textarea readonly spellcheck="false" rows="5" id="snippet" aria-label="README 片段" data-aria="README snippet"></textarea>
+    <div class="snippet-actions">
+      <button type="button" id="copy-readme" disabled data-en="Copy Markdown">复制 Markdown</button>
+      <small id="snippet-status" role="status" aria-atomic="true"></small>
+    </div>
   </details>
 </main>
 <footer>

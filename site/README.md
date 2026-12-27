@@ -12,7 +12,7 @@ The navigation and adoption table feature Foundation and Detailed. Keep the Chen
 
 Foundation and Detailed link to [the bilingual form](../docs/attribution/index.html) with `?edition=foundation` or `?edition=detailed` and the reader’s `lang`. The form allows switching editions. With an unknown or missing edition, it requires an explicit selection. The ChenXing Edition has fixed credits.
 
-`site/attribution/build.mjs` embeds both verified masters and the original byte offsets of the four placeholders. The static page checks the masters and produces a local LICENSE download without submitting the names or year. Browser tests open both language variants of each entry and compare each download against the master with just the four fields filled.
+`site/attribution/build.mjs` embeds both verified masters and the original byte offsets of the four placeholders. The static page generates a new LICENSE locally. Copy and download use the same bytes. The optional README note links to the chosen edition and a sibling `LICENSE` file. Its scope stays out of the license text. Names, year and scope are never submitted. Browser tests compare the downloaded and copied texts with the filled master and check the manual selection when clipboard access is denied.
 
 ## Cases and checks
 

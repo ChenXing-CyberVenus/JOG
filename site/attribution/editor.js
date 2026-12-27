@@ -4,6 +4,7 @@ const decoder = new TextDecoder("utf-8", {fatal:true, ignoreBOM:true});
 const form = get("form");
 const year = get("year"), zh = get("zh"), en = get("en"), same = get("same");
 const download = get("download"), full = get("full");
+const copyLicense = get("copy-license"), scope = get("scope"), copyReadme = get("copy-readme");
 const originalLabels = Array.from(document.querySelectorAll("[data-en]"), node => [node,node.textContent]);
 const originalAria = Array.from(document.querySelectorAll("[data-aria]"), node => [node,node.ariaLabel || node.getAttribute("aria-label")]);
 const statusText = {
@@ -11,7 +12,7 @@ const statusText = {
   year:["请输入四位数字年份。","Enter a four-digit year."],
   zh:["请填写中文行的创作者署名。","Enter the names for the Chinese line."],
   en:["请填写英文行的署名，或选用相同署名。","Enter the English line or use the same names."],
-  invalid:["署名须为单行文字，请检查换行符和占位符。","Use a single line of names without template placeholders."],
+  invalid:["请填写可见的单行署名，去掉换行符和模板占位符。","Use visible names on one line without template placeholders."],
   ready:["已填写两行。请核对后下载。","Both lines are complete. Check them before downloading."],
   error:["正本校验失败，已停止导出。","License verification failed. Download unavailable."]
 };
@@ -62,10 +63,12 @@ function source() {
   const picked = form.querySelector('input[name="edition"]:checked');
   return picked && db[picked.value];
 }
+// Ignore invisible-only entries without stripping joiners from real names.
+const visible = s => /[^\s\p{Cf}\p{Default_Ignorable_Code_Point}]/u.test(s);
 function nameError(input) {
   const value = input.value;
   if (!value.trim()) return input.id;
-  if (/[\u0000-\u001f\u007f-\u009f\u2028\u2029]/u.test(value)
+  if (!visible(value) || /[\u0000-\u001f\u007f-\u009f\u2028\u2029]/u.test(value)
       || fields.some(line=>line.slice(1).some(marker=>value.includes(marker)))) return "invalid";
   return "";
 }
@@ -94,10 +97,43 @@ function preview(node,parts,name) {
   [year.value,name].forEach((text,i) => {
     if (i) node.append(" ");
     const value = document.createElement("bdi");
-    if (!text.trim()) value.className = "blank";
-    value.textContent = text.trim() ? text : parts[1+i];
+    if (!visible(text)) value.className = "blank";
+    value.textContent = visible(text) ? text : parts[1+i];
     node.append(value);
   });
+}
+const licenseText = () => segments(source()).map(bytes=>decoder.decode(bytes)).join("");
+function showText() {
+  const value=full.open && !full.hidden ? licenseText() : "";
+  if(get("body").value!==value) get("body").value=value;
+}
+function showReadme() {
+  const selected=source(), raw=scope.value.trim();
+  const enabled=verified && selected && visible(raw) && !/[\u0000-\u001f\u007f-\u009f\u2028\u2029]/u.test(raw);
+  get("readme").hidden=!verified || !selected;
+  copyReadme.disabled=!enabled;
+  get("snippet-status").textContent=enabled ? "" : (english ? "Enter the scope first." : "请先填写适用范围。");
+  get("snippet").hidden=!enabled;
+  if(!enabled){get("snippet").value="";return}
+  const edition=new URL(selected===db.Detailed ? "../detailed/" : "../", document.querySelector('link[rel=canonical]').href);
+  edition.searchParams.set('lang',english?'en':'zh');
+  // Keep user-supplied paths and names literal in Markdown.
+  const literal=raw.replace(/[\\`*_\[\]<>!&|~$]/g,'\\$&');
+  get("snippet").value=
+    `[${selected.id}](${edition.href}) · [LICENSE](./LICENSE)\n\n**${english?'Scope':'适用范围'}** · ${literal}`;
+}
+async function copyText(text, node, status) {
+  try {
+    await navigator.clipboard.writeText(text);
+    status.textContent=english ? "Copied." : "已复制。";
+  } catch {
+    if(node===get("body")){full.open=true;showText()}
+    if(node.value!==text)return;
+    node.focus();
+    node.select();
+    node.scrollTop=0;
+    status.textContent=english ? "Text selected. Use Copy on your device." : "文字已选中，请用设备的复制命令。";
+  }
 }
 function update() {
   if (same.checked) en.value = zh.value;
@@ -108,10 +144,11 @@ function update() {
   preview(get("preview-zh"), fields[0], zh.value);
   preview(get("preview-en"), fields[1], en.value);
   full.hidden = !selection || !verified;
-  get("body").textContent = full.open && !full.hidden ? segments(selection).map(bytes=>decoder.decode(bytes)).join("") : "";
+  showText();
+  showReadme();
   const info = statusText[status][english?1:0];
   if (get("status").textContent !== info) get("status").textContent = info;
-  download.disabled = !verified || status!=="ready";
+  copyLicense.disabled = download.disabled = !verified || status!=="ready";
   const yearInvalid = Boolean(year.value && !/^[0-9]{4}$/.test(year.value));
   year.setAttribute("aria-invalid",String(yearInvalid));
   for (const input of [en,zh]) {
@@ -128,7 +165,14 @@ form.addEventListener("input",event=>{
   }
   update();
 });
-full.addEventListener("toggle",update);
+full.addEventListener("toggle",showText);
+scope.addEventListener("input",showReadme);
+copyLicense.onclick=()=>{
+  if(verified && check()==="ready") copyText(licenseText(),get("body"),get("status"));
+};
+copyReadme.onclick=()=>{
+  if(!copyReadme.disabled) copyText(get("snippet").value,get("snippet"),get("snippet-status"));
+};
 download.addEventListener("click",()=>{
   if (!verified || check()!=="ready") return;
   const file = new Blob(segments(source()),{type:"application/octet-stream"});
@@ -154,7 +198,11 @@ async function initialize() {
       });
     }
     verified = true;
-  } catch { failed = true; }
+    document.documentElement.classList.add("interactive");
+  } catch {
+    failed = true;
+    get("manual").querySelector("p").textContent=statusText.error[english?1:0];
+  }
   update();
 }
 form.reset();

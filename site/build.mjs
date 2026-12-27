@@ -320,8 +320,8 @@ ${history?`<style>
 </style>
 `:''}<link rel="icon" href="${dir}mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${dir}cloudig/history.css">
-<link rel="stylesheet" href="${dir}reader.css?v=4">
-<script src="${dir}reader.js?v=2" defer></script>
+<link rel="stylesheet" href="${dir}reader.css?v=5">
+<script src="${dir}reader.js?v=3" defer></script>
 </head>
 <body id="top" class="${history?'book':'license'}">
 <header><div class="bar">

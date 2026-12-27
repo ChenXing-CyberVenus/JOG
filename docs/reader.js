@@ -94,7 +94,7 @@
       else link.removeAttribute('aria-current');
     }
   }
-  function visit(hash) {
+  function visit(hash, focus=false) {
     if(!hash) return;
     const target=document.getElementById(hash.slice(1));
     if(!target)return;
@@ -106,6 +106,10 @@
     const parent=target.closest('section');
     if(parent?.hidden && target.hasAttribute('data-level')) toggle(+target.dataset.level,true);
     if(menu.matches) contents.open=false;
+    if(focus){
+      if(!target.hasAttribute('tabindex') && target.tabIndex<0) target.tabIndex=-1;
+      target.focus({preventScroll:true});
+    }
     target.scrollIntoView({block:'start'});
     markSection();
   }
@@ -117,7 +121,7 @@
     if(link && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) {
       e.preventDefault();
       if(link.hash!==location.hash) history.pushState(null,'',link.hash);
-      visit(link.hash);
+      visit(link.hash, e.detail===0);
     } else if(menu.matches&&!contents.contains(e.target))contents.open=false;
   });
   addEventListener('popstate',()=>{
@@ -130,9 +134,9 @@
   addEventListener('hashchange',()=>visit(location.hash));
   addEventListener('scroll',markSection,{passive:true});
   const copy=one('#copy');
-  const download=one('a[download]');
+  const download=one('.tools a[download][data-edition]');
   let restore;
-  if(copy) {
+  if(copy && download) {
     const label=copy.innerHTML;
     copy.onclick=async()=>{
       try{

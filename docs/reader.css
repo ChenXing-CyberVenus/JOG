@@ -17,6 +17,10 @@
 :root[data-compare=yes] .front h1 b{font-size:clamp(21px,2.7cqw,31px)}
 :root[data-compare=yes] main .history-frontispiece span+span{margin-top:4px}
 html{overflow-anchor:none}
+/* Without a script, present both languages with a readable break. */
+html:not(.active) :is(.pair,.toc a>span,.front h1)>span[lang]{display:block}
+html:not(.active) .tabs a{flex-direction:column;justify-content:center;line-height:1.3}
+html:not(.active) :is(.tools a,.alt,summary,footer a,.cite-links)>span[lang]+span[lang]::before{content:" / "}
 main [id]{scroll-margin-top:calc(var(--bar) + 24px)}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--ui);min-width:280px}
 body:before{position:fixed;content:"";inset:0;background:linear-gradient(118deg,#cf968e55,#edc68755 32%,#d3af9544 70%,#84afb169);z-index:-1}
@@ -96,6 +100,8 @@ footer{max-width:1180px;margin:30px auto;flex-wrap:wrap;justify-content:center;g
  .bar{gap:18px;font-size:14px}
  .tabs{gap:16px;margin-left:0}
  aside{position:sticky;top:var(--bar);z-index:3;max-height:calc(100dvh - var(--bar));background:var(--paper);padding:0 5%;border-block:1px solid var(--line)}
+ html:not(.active) aside{position:static;max-height:none;overflow:visible}
+ html:not(.active) main [id]{scroll-margin-top:calc(var(--bar) + 12px)}
  #contents>summary{padding:9px 0;font-size:14px}
  .levels{grid-template-columns:repeat(4,1fr)}
  main.sheet,main.history-document{border:0}

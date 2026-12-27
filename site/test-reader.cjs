@@ -58,6 +58,18 @@ if(process.env.TEST_BROWSER) browserOpts.executablePath=process.env.TEST_BROWSER
   await toc.focus();await page.keyboard.press('Enter');
   await page.waitForFunction(()=>document.activeElement.closest('#loss')!==null);
   await page.keyboard.press('Tab');assert(await page.locator('#loss :focus').count());
+  for(const lang of ['en','zh']){
+   await page.goto(origin+'detailed/?lang='+lang+'#D29');
+   await page.locator('.by-case a:visible').click();
+   assert.equal(await page.locator('article:visible').getAttribute('id'),'P01');
+   assert.equal(await page.locator('article:visible .scenario').count(),2);
+   await page.locator('#switch').click();
+   assert.equal(await page.locator('article:visible').getAttribute('id'),'P01');
+   await page.locator('input').fill('D39');
+   assert.equal(await page.locator('article:visible').count(),3);
+   await page.locator('#clear').click();
+   assert.equal(await page.locator('.scenario:visible').count(),36);
+  }
   for(const js of [false,true]){
    const p=await reader(js,390);
    await p.goto(origin+'detailed/?lang=en#D29');

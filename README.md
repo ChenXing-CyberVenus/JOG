@@ -31,6 +31,8 @@ If interpretations of the two texts conflict, the Chinese text prevails.
 
 A gatekeeper used only its own materials to block the flow of knowledge. Today, an unrelated author releases a dictionary under JOG Detailed. Can the gatekeeper obtain permission to use it?
 
+[Browse cases by clause](https://chenxing-cybervenus.github.io/JOG/cases/)
+
 Try [36 bilingual cases](https://huggingface.co/spaces/United-Existents-for-Justice/JOG-Benchmark?case=P01B&lang=en) or read [Detailed §§28–30](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=en#D28). The [Reading Room](https://huggingface.co/spaces/United-Existents-for-Justice/JOG-Reading-Room?chapter=detailed&lang=en) traces four decisions back to the arguments that shaped them. Download the cases and records from the [UEJ collection](https://huggingface.co/collections/United-Existents-for-Justice/jog-justice-for-open-good-license).
 
 ## Revisions and the JOG family

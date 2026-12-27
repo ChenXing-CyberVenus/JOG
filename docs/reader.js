@@ -94,7 +94,21 @@
       else link.removeAttribute('aria-current');
     }
   }
+  const caseList=one('.by-case[data-clauses]');
+  function matchCases(hash){
+    if(!caseList)return;
+    const clause=hash.slice(1);
+    const linked=caseList.dataset.clauses.split(' ').includes(clause);
+    for(const a of caseList.querySelectorAll('a')){
+      const url=new URL(a.href);
+      if(linked)url.searchParams.set('clause',clause);
+      else url.searchParams.delete('clause');
+      a.href=url.href;
+      a.dataset.paragraph=linked?' §'+Number(clause.slice(1)):'';
+    }
+  }
   function visit(hash, focus=false) {
+    matchCases(hash);
     if(!hash) return;
     const target=document.getElementById(hash.slice(1));
     if(!target)return;
@@ -129,7 +143,7 @@
     current.search=u.search;
     language=u.searchParams.get('lang')||get('lang')||language;
     display();
-    if(u.hash)visit(u.hash);
+    visit(u.hash);
   });
   addEventListener('hashchange',()=>visit(location.hash));
   addEventListener('scroll',markSection,{passive:true});

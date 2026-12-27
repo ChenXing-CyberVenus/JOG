@@ -158,6 +158,11 @@ main[data-edition=detailed] .article [data-level]{position:relative}
  .bar{gap:6px;font-size:12px}
  .tabs{gap:7px}
 }
+.by-case{padding:4px 0}
+.by-case a{text-decoration:none}
+.by-case a:hover{text-decoration:underline}
+.by-case a::after{content:attr(data-paragraph)}
+html:not(.active) :is(.by-case,footer)>span[lang]+span[lang]::before{content:" / "}
 .cite-links{font:13px/1.8 var(--ui);padding:6px 0 10px;color:var(--light)}
 .cite-links a{text-underline-offset:3px;text-decoration-color:var(--line);color:var(--accent);white-space:nowrap}
 .cite-links a:hover,.cite-links a:focus-visible{text-decoration-color:currentColor}

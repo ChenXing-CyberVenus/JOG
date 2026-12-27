@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
+import {casesPage, clauses} from './cases.mjs';
 import { ornament } from '../docs/cloudig/history-ornaments.js';
 
 process.chdir(fileURLToPath(new URL('../', import.meta.url)));
@@ -291,6 +292,7 @@ function generate(kind) {
     </section>`).join('\n');
   const levelsUI=levels.map((l,i)=>`<button data-rank="${i}" aria-pressed="${i<3}" type="button"><img width="24" height="26" src="${dir}cloudig/InfoValue-${l}${i===3?'-Grey':''}.svg" alt="">${duo(labels[i],l)}</button>`).join('');
   const title=titleOf(kind);
+  const findCases=duo(`<a href="${dir}cases/zh/" data-cases>查找案例</a>`,`<a href="${dir}cases/" data-cases>Case index</a>`);
   const cover=history?`<div class="history-frontispiece"><div class="history-kicker">${duo('第一卷　·　八月到十二月','VOLUME I　·　AUGUST TO DECEMBER')}</div>
   <h1>${book.title}</h1><div class="history-dedication">${book.credit}<br><a href="#contributors">${duo('本卷奥思名录','Osis in this volume')}</a></div>
   <figure class="history-art"><img class="history-art-dawn" src="../cloudig/history-dawn.png" alt=""><img class="history-art-night" src="../cloudig/history-night.png" alt=""></figure></div>`
@@ -320,8 +322,8 @@ ${history?`<style>
 </style>
 `:''}<link rel="icon" href="${dir}mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${dir}cloudig/history.css">
-<link rel="stylesheet" href="${dir}reader.css?v=5">
-<script src="${dir}reader.js?v=3" defer></script>
+<link rel="stylesheet" href="${dir}reader.css?v=6">
+<script src="${dir}reader.js?v=4" defer></script>
 </head>
 <body id="top" class="${history?'book':'license'}">
 <header><div class="bar">
@@ -339,6 +341,7 @@ ${history?`<style>
 <div class="levels">${levelsUI}</div>
 <p>${history?duo('万象与采云的四档信息价值。展开折叠档可读出处。','Four reading levels from 万象 and Cloudig. Fold opens the sources.'):duo('分档只影响阅读。下载始终包含中英全文。','Reading levels affect the view only. Downloads include both full texts.')}</p></div>
 <a class="alt" href="${history?dir:dir+'history/'}" data-local>${history?duo('读基础版 1.0','Read Foundation 1.0'):duo('读《JOG 史》','Read the history')} ↗</a>
+<div class="by-case"${kind==='detailed'?` data-clauses="${clauses.join(' ')}"`:''}>${findCases}</div>
 <div class="cite-links">${duo('引用','Cite')}　<a href="citation.bib" download="${edition?.id || 'JOG-History'}.bib">BibTeX</a> · <a href="citation.json" download="${edition?.id || 'JOG-History'}.json">CSL JSON</a></div>
 </details>
 <div id="excerpt" hidden>${duo('节选','Excerpt')} · <button id="reset">${duo('恢复全文','Show full text')}</button></div>
@@ -350,6 +353,7 @@ ${cover}
 </main>
 </div>
 <footer>
+${findCases}
 <a href="${hf}JOG-Reading-Room">${duo('合议阅读室','Reading Room')} ↗</a>
 <a href="${hf}JOG-Benchmark">${duo('36 个案例','36 case exercises')} ↗</a>
 <a href="${repo}/blob/main/history/README.md">${duo('署名与史料','Contributors and sources')}</a>
@@ -368,9 +372,15 @@ for(const [kind,edition] of Object.entries(editions)) {
 }
 emitCitations('history','docs/history/');
 emit('docs/history/index.html',generate('history'));
+if(!check) mkdirSync('docs/cases/zh',{recursive:true});
+for (const lang of ['en','zh']){
+  emit('docs/cases/'+(lang==='zh'?'zh/':'')+'index.html',casesPage({lang,origin,enc,ornament}));
+}
 emit('docs/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${Object.keys(works).map(k => '  <url><loc>'+webURL(k)+'</loc></url>').join('\n')}
+  <url><loc>${origin}cases/</loc></url>
+  <url><loc>${origin}cases/zh/</loc></url>
 </urlset>
 `);
 console.log(check ? 'Verified all licenses and history' : 'Built all licenses and history', digest, detailedHash, chenxingHash);

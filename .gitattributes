@@ -6,4 +6,6 @@ docs/detailed/LICENSE.txt -text
 licenses/JOG-1.2.txt -text
 docs/chenxing/LICENSE.txt -text
 docs/cloudig/** -text
+docs/cases/LICENSE -text
+docs/cases/cases.jsonl -text
 *.png binary

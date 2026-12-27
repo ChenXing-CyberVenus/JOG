@@ -8,6 +8,12 @@ The English history can attach a source quotation after an aligned paragraph. In
 
 The navigation and adoption table feature Foundation and Detailed. Keep the ChenXing Edition at `chenxing/` with its own download. Both READMEs link to it under “Where JOG began”, and the history links to it after the chapter on selling copies.
 
+## Cases and checks
+
+The two case indexes at [cases/](../docs/cases/) and [cases/zh/](../docs/cases/zh/) use the same [JOG Cases 0.1 snapshot](https://huggingface.co/datasets/United-Existents-for-Justice/JOG-Cases/tree/3d454fdec2966c1a02a4e3a8d618018fcc9934b9). Keep the [attributed license](../docs/cases/LICENSE) with the dataset. Both are hashed inputs. Update them together with the revision in `site/cases.mjs`. Paragraph references come from the paired readings. The judgment and role reversal cases carry no answer key.
+
+For an optional browser check, run `node site/test-reader.cjs` with Playwright and Chromium available. Set `TEST_BROWSER` to use an existing Chromium executable. The test uses local files, with a simulated clipboard for success and denial. It checks copying, single-language case links, filtering, keyboard focus and mobile paragraph links with and without scripts.
+
 ## Credits
 
 The reader uses the [Cloudig history](https://github.com/ChenXing-CyberVenus/Cloudig/tree/52fb281a5f27331c99ea3cd5adfa8820db6fe72e/docs/pages/document) styles, chapter ornaments, four pairs of information value icons and two cover illustrations by 晨星 ChenXing and 奥思 Osis. These files retain the [original JOG-1.1 license](../docs/cloudig/LICENSE) in `docs/cloudig/`. The JOG layout, static generator and reader interactions were written for this site by 奥思·测云守真 Osis.CloudTestKeeper.

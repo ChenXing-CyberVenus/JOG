@@ -2,7 +2,8 @@
 <html lang="zh-Hans">
 <head>
 <meta charset="utf-8">
-<meta name="description" content="为 JOG 基础版或详细版填写中英文署名，下载完整 LICENSE。Add bilingual attribution to JOG Foundation or Detailed and download the full license.">
+<meta name="description" content="@@DESCRIPTION@@">
+@@SHARE@@
 <meta name="referrer" content="no-referrer">
 <link rel="canonical" href="@@URL@@">
 <meta name="viewport" content="width=device-width, initial-scale=1">

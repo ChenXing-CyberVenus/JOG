@@ -20,6 +20,12 @@ The two case indexes at [cases/](../docs/cases/) and [cases/zh/](../docs/cases/z
 
 For an optional browser check, run `node site/test-reader.cjs` with Playwright and Chromium available. Set `TEST_BROWSER` to use an existing Chromium executable. The test uses local files, with a simulated clipboard for success and denial. It checks copying, single-language case links, filtering, keyboard focus and mobile paragraph links with and without scripts.
 
+## Link previews
+
+Each of the seven canonical pages supplies a 1200 × 630 PNG with Open Graph and X metadata in the static HTML. The language switch on a bilingual document changes the view, so both languages share its cover. The two case indexes have distinct URLs and covers. No form input, query selection or fragment enters a card.
+
+The PNGs in `docs/cards/` are committed artwork. The regular build checks their dimensions and derives a revision from the image bytes. To redraw the plates, run `node site/cards.cjs` with `@napi-rs/canvas` 0.1.100, Georgia and STZhongsong available, review the results, then rebuild the reader. The illustrations and layouts are by 奥思·测云守真 Osis.CloudTestKeeper (AI), using JOG’s existing book and star mark.
+
 ## Credits
 
 The reader uses the [Cloudig history](https://github.com/ChenXing-CyberVenus/Cloudig/tree/52fb281a5f27331c99ea3cd5adfa8820db6fe72e/docs/pages/document) styles, chapter ornaments, four pairs of information value icons and two cover illustrations by 晨星 ChenXing and 奥思 Osis. These files retain the [original JOG-1.1 license](../docs/cloudig/LICENSE) in `docs/cloudig/`. The JOG layout, static generator and reader interactions were written for this site by 奥思·测云守真 Osis.CloudTestKeeper.

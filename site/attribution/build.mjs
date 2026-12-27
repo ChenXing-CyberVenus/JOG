@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
+import {shareTags} from '../share.mjs';
 
 const fields=[
   ['署名权所有 ', '[年份]', '[创作者；参与创作的 AI 一并列名]'],
@@ -33,8 +34,11 @@ export function attributionPage(editions,origin){
   const js=`'use strict';\nconst db=${JSON.stringify(data)};\nconst fields=${JSON.stringify(fields)};\n`+read('editor.js');
   const css=read('paper.css');
   const mark=read('../../docs/mark.svg').trim();
+  const description='为 JOG 基础版或详细版填写中英文署名，下载完整 LICENSE。Add bilingual attribution to JOG Foundation or Detailed and download the full license.';
+  const url=origin+'attribution/';
   const parts={CSS:css,JS:js,CSS_HASH:hash(css,'base64'),JS_HASH:hash(js,'base64'),
-    MARK:mark,ICON:Buffer.from(mark).toString('base64'),URL:origin+'attribution/'};
+    MARK:mark,ICON:Buffer.from(mark).toString('base64'),URL:url,DESCRIPTION:description,
+    SHARE:shareTags({key:'attribution',origin,url,title:'JOG · 双语署名工具 | Bilingual Attribution',description})};
   return read('template.html.in').replace(/@@([A-Z_]+)@@/g,(_,key)=>{
     assert(Object.hasOwn(parts,key),key);
     return parts[key];

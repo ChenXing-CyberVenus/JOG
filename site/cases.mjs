@@ -1,6 +1,7 @@
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
+import {shareTags} from './share.mjs';
 
 // JOG Cases pilot 0.1, UEJ. The credited notice and terms travel with the data.
 // Keep all question text from the public release, without leaking the key in the HTML.
@@ -84,10 +85,7 @@ export function casesPage({lang,origin,enc,ornament}){
 <link rel="alternate" hreflang="x-default" href="${url}">
 <link rel="license" href="${base}LICENSE">
 <link rel="icon" href="${back}mark.svg" type="image/svg+xml">
-<meta property="og:type" content="website">
-<meta property="og:url" content="${current}">
-<meta property="og:title" content="${title} · UEJ">
-<meta property="og:description" content="${subtitle}">
+${shareTags({key:zh?'cases-zh':'cases',origin,url:current,title:title+' · UEJ',description:subtitle})}
 <script type="application/ld+json">${JSON.stringify(dataset)}</script>
 <link rel="stylesheet" href="${back}reader.css?v=6">
 <link rel="stylesheet" href="${base}index.css">

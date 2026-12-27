@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import {casesPage, clauses} from './cases.mjs';
 import {attributionPage} from './attribution/build.mjs';
+import {shareTags} from './share.mjs';
 import { ornament } from '../docs/cloudig/history-ornaments.js';
 
 process.chdir(fileURLToPath(new URL('../', import.meta.url)));
@@ -261,20 +262,12 @@ function metadata(kind, title) {
     inLanguage:['zh-CN','en'], description:desc, creditText:credit};
   if (editions[kind]) Object.assign(card,{identifier:editions[kind].id,
     encoding:{'@type':'MediaObject',contentUrl:url+'LICENSE.txt',encodingFormat:'text/plain'}});
-  const image = origin + 'cloudig/history-dawn.png';
   return `<link rel="canonical" href="${url}">
 <link rel="alternate" type="application/vnd.citationstyles.csl+json" title="CSL JSON" href="citation.json">
 <link rel="alternate" type="application/x-bibtex" title="BibTeX" href="citation.bib">
 <meta name="description" content="${enc(desc)}">
 <meta name="author" content="${enc(credit)}">
-<meta property="og:type" content="article">
-<meta property="og:site_name" content="JOG · Justice For Open Good License">
-<meta property="og:title" content="${enc(title)}">
-<meta property="og:url" content="${url}">
-<meta property="og:description" content="${enc(desc)}">
-<meta property="og:image" content="${image}">
-<meta property="og:image:alt" content="采云史 · Cloudig history">
-<meta name="twitter:card" content="summary_large_image">
+${shareTags({key:kind,origin,url,title,description:desc,type:'article'})}
 <script type="application/ld+json">${JSON.stringify(card).replaceAll('<','\\u003c')}</script>`;
 }
 

@@ -28,6 +28,26 @@ if(process.env.TEST_BROWSER) browserOpts.executablePath=process.env.TEST_BROWSER
    page.setDefaultTimeout(4500);
    return page;
   }
+  // Clients that fetch card metadata never need reader scripts or form values.
+  const share=await reader(false,390);
+  const base='https://chenxing-cybervenus.github.io/JOG/';
+  const getTag=(attr,key)=>share.locator('head meta['+attr+'="'+key+'"]').getAttribute('content');
+  for(const [dir,key] of Object.entries({'':'foundation','detailed/':'detailed','chenxing/':'chenxing',
+      'history/':'history','cases/':'cases','cases/zh/':'cases-zh','attribution/':'attribution'})){
+   await share.goto(origin+dir);
+   assert.equal(await getTag('property','og:url'),base+dir);
+   assert.equal(await getTag('name','twitter:card'),'summary_large_image');
+   for(const prop of ['title','description','image','image:alt']){
+    const value=await getTag('property','og:'+prop);
+    assert(value && value===await getTag('name','twitter:'+prop),key+' '+prop);
+   }
+   const image=new URL(await getTag('name','twitter:image'));
+   assert.equal(image.origin+image.pathname,base+'cards/'+key+'.png');
+   const bytes=fs.readFileSync(path.join(root,'cards',key+'.png'));
+   assert.equal(image.search,'?v='+require('node:crypto').createHash('sha256').update(bytes).digest('hex').slice(0,12));
+  }
+  await share.context().close();
+  console.log('Seven static link cards OK');
   const page=await reader(true,1280);
   await page.addInitScript(()=>{
    Object.defineProperty(navigator,'clipboard',{value:{async writeText(text){
@@ -105,9 +125,11 @@ if(process.env.TEST_BROWSER) browserOpts.executablePath=process.env.TEST_BROWSER
   for(const lang of ['en','zh']){
    await page.goto(origin+'detailed/?lang='+lang+'#D29');
    await page.locator('.by-case a:visible').click();
+   await page.locator('.finder').waitFor();
    assert.equal(await page.locator('article:visible').getAttribute('id'),'P01');
    assert.equal(await page.locator('article:visible .scenario').count(),2);
    await page.locator('#switch').click();
+   await page.locator('.finder').waitFor();
    assert.equal(await page.locator('article:visible').getAttribute('id'),'P01');
    await page.locator('input').fill('D39');
    assert.equal(await page.locator('article:visible').count(),3);

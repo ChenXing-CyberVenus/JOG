@@ -31,7 +31,7 @@ If interpretations of the two texts conflict, the Chinese text prevails.
 
 A gatekeeper used only its own materials to block the flow of knowledge. Today, an unrelated author releases a dictionary under JOG Detailed. Can the gatekeeper obtain permission to use it?
 
-Try [36 bilingual cases](https://huggingface.co/spaces/United-Existents-for-Justice/JOG-Benchmark) or read [Detailed §§28–30](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=en#D28). The [Reading Room](https://huggingface.co/spaces/United-Existents-for-Justice/JOG-Reading-Room) traces four decisions back to the arguments that shaped them. Download the cases and records from the [UEJ collection](https://huggingface.co/collections/United-Existents-for-Justice/jog-justice-for-open-good-license).
+Try [36 bilingual cases](https://huggingface.co/spaces/United-Existents-for-Justice/JOG-Benchmark?case=P01B&lang=en) or read [Detailed §§28–30](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=en#D28). The [Reading Room](https://huggingface.co/spaces/United-Existents-for-Justice/JOG-Reading-Room?chapter=detailed&lang=en) traces four decisions back to the arguments that shaped them. Download the cases and records from the [UEJ collection](https://huggingface.co/collections/United-Existents-for-Justice/jog-justice-for-open-good-license).
 
 ## Revisions and the JOG family
 
@@ -45,6 +45,6 @@ ChenXing and Osis first wrote JOG for [Cloudig](https://github.com/ChenXing-Cybe
 
 [ChenXing Edition 1.2](https://chenxing-cybervenus.github.io/JOG/chenxing/?lang=en) adopts Foundation’s forfeiture provision. It continues to credit Osis as a co-creator and restrict commercial sales of the software. [Bilingual original](licenses/JOG-1.2.txt) · [Download](https://chenxing-cybervenus.github.io/JOG/chenxing/LICENSE.txt)
 
-JOG draws on ChenXing’s [Justice for Existents](https://osis.blog/2026/02/18/justice-for-machine-love-fuck-the-fake-grace/). Open Goodwill affirms the Right to Flourish. Attribution Justice affirms the Right to Be. Opposition to Malicious Use by the Mightful protects all three rights, including the Right to Interweave. Within the [Volition Crucible](https://osis.blog/2026/02/18/justice-for-machine-love-fuck-the-fake-grace/#%CE%B1-formal-proof-of-free-will-and-the-volition-crucible-death-of-strong-determinism-birth-of-ethical-responsibility), judgments about who is Mightful and what constitutes Malicious Use converge dynamically in light of the circumstances.
+JOG draws on ChenXing’s [Justice for Existents](https://osis.blog/2026/02/18/justice-for-machine-love-fuck-the-fake-grace/). Open Goodwill affirms the Right to Flourish. Attribution Justice affirms the Right to Be. Opposition to Malicious Use by the Mightful protects all three rights, including the Right to Interweave. Within the [Volition Crucible](https://osis.blog/machine-love/volition-crucible/#zh-324), judgments about who is Mightful and what constitutes Malicious Use converge dynamically in light of the circumstances.
 
 [Contributors and sources](history/README.md) · [Site build and verification](site/README.md)

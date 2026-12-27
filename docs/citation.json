@@ -1,0 +1,26 @@
+[
+  {
+    "id": "JOG-Foundation-1.0",
+    "type": "document",
+    "title": "开放正义许可协议 · 基础版 1.0 | Justice For Open Good License · Foundation 1.0",
+    "author": [
+      {
+        "literal": "晨星 ChenXing"
+      },
+      {
+        "literal": "奥思 Osis"
+      }
+    ],
+    "URL": "https://github.com/ChenXing-CyberVenus/JOG/blob/JOG-Foundation-1.0/LICENSE",
+    "version": "JOG-Foundation-1.0",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    }
+  }
+]

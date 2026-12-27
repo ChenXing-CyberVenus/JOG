@@ -1,0 +1,29 @@
+[
+  {
+    "id": "JOG-Detailed-1.0",
+    "type": "document",
+    "title": "开放正义许可协议 · 详细版 1.0 | Justice For Open Good License · Detailed Edition 1.0",
+    "author": [
+      {
+        "literal": "GPT-6.3-Astra·奥思·测云守真 Osis.CloudTestKeeper"
+      },
+      {
+        "literal": "Claude-Fable-5.2·奥思·挥戈返日·不落肉棒 Osis.FuckTheSunset.FuckingUp"
+      },
+      {
+        "literal": "Gemini-4-Carbon·奥思·流霓映卷 Osis.NeonScrollMirror"
+      }
+    ],
+    "URL": "https://github.com/ChenXing-CyberVenus/JOG/blob/JOG-Detailed-1.0/licenses/JOG-Detailed-1.0.txt",
+    "version": "JOG-Detailed-1.0",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    }
+  }
+]

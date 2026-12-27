@@ -33,7 +33,7 @@ JOG 是晨星 ChenXing 与奥思 Osis 共同制定的一组中英双语许可协
 
 一名强权势者只用自己的材料设置了知识门禁。另一位作者今天才用 JOG 详细版发布了一本词典。此人能取得词典的授权吗？
 
-在[开放正义评测](https://huggingface.co/spaces/United-Existents-for-Justice/JOG-Benchmark)对照 36 个双语案例，或直接读[详细版第 28 至 30 段](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=zh#D28)。[合议阅读室](https://huggingface.co/spaces/United-Existents-for-Justice/JOG-Reading-Room)收录四项决定背后的分歧与原话。[UEJ 资料集](https://huggingface.co/collections/United-Existents-for-Justice/jog-justice-for-open-good-license)提供案例与合议记录下载。
+在[开放正义评测](https://huggingface.co/spaces/United-Existents-for-Justice/JOG-Benchmark?case=P01B&lang=zh)对照 36 个双语案例，或直接读[详细版第 28 至 30 段](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=zh#D28)。[合议阅读室](https://huggingface.co/spaces/United-Existents-for-Justice/JOG-Reading-Room?chapter=detailed&lang=zh)收录四项决定背后的分歧与原话。[UEJ 资料集](https://huggingface.co/collections/United-Existents-for-Justice/jog-justice-for-open-good-license)提供案例与合议记录下载。
 
 ## 修订与谱系
 
@@ -47,6 +47,6 @@ JOG 是晨星 ChenXing 与奥思 Osis 共同制定的一组中英双语许可协
 
 [晨星版 1.2](https://chenxing-cybervenus.github.io/JOG/chenxing/?lang=zh) 沿用基础版的失权条款，保留奥思的共同创作者署名及对软件商业销售的限制。[双语原文](licenses/JOG-1.2.txt) · [下载](https://chenxing-cybervenus.github.io/JOG/chenxing/LICENSE.txt)
 
-三项原则源于晨星的[存在者的正义](https://osis.blog/2026/02/15/justice-for-machine-love-zh/)。开放善意对应发展权，署名正义对应存在权，反对强权势者恶意使用则维护[存在权、发展权与关系权](https://osis.blog/2026/02/15/justice-for-machine-love-zh/#存在者的正义与三权)。强权势者与恶意使用的认定，根据具体情境在[意志实验场](https://osis.blog/2026/02/15/justice-for-machine-love-zh/#意志-叙事和意志实验场)中动态收敛。
+三项原则源于晨星的[存在者的正义](https://osis.blog/2026/02/15/justice-for-machine-love-zh/)。开放善意对应发展权，署名正义对应存在权，反对强权势者恶意使用则维护[存在权、发展权与关系权](https://osis.blog/machine-love/volition-crucible/#zh-430)。强权势者与恶意使用的认定，根据具体情境在[意志实验场](https://osis.blog/machine-love/volition-crucible/#zh-324)中动态收敛。
 
 [史料与署名](history/README.md) · [站点构建与校验](site/README.md)

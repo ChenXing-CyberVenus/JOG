@@ -137,14 +137,17 @@ const editions = {
 // Link only the reader's existing words. Downloads and clipboard text use the signed masters.
 const mlZh = 'https://osis.blog/2026/02/15/justice-for-machine-love-zh/';
 const mlEn = 'https://osis.blog/2026/02/18/justice-for-machine-love-fuck-the-fake-grace/';
-const rights = mlZh + '#存在者的正义与三权';
-const might = rights + ':~:text=谁离具有免责保护的制度性否定强力';
-const crucible = mlZh + '#意志-叙事和意志实验场:~:text=何谓意志实验场';
-const responsibility = mlZh + '#人文作者对ai意识的否认即不伦理-也不明智:~:text=他们担心如果承认AI意识那么制造者就会不负责任';
+const chapter = 'https://osis.blog/machine-love/';
+const crucible = chapter + 'volition-crucible/#zh-324';
+const might = chapter + 'volition-crucible/#zh-411';
+const rights = chapter + 'volition-crucible/#zh-430';
+const rightsEn = 'https://osis.blog/2025/04/14/glossary-behind-the-scenes-2/#rights-defs';
+const responsibility = chapter + 'consciousness/#zh-1510';
+const responsibilityEn = chapter + 'consciousness/en/#en-1483:~:text=acknowledging%20AI%20consciousness%20would%20let%20the%20creators%20off%20the%20hook';
 function clausePair(zh, en, id) {
   const texts = [enc(zh), enc(en)];
   function link(column, phrase, url) {
-    const lang = url.startsWith(mlZh) ? 'zh-CN' : 'en';
+    const lang = url === mlEn || url === rightsEn || url.includes('/en/#') ? 'en' : 'zh-CN';
     const hint = lang === 'en' ? 'English text' : column === 1 ? 'Chinese original' : '中文原文';
     assert.equal(texts[column].split(enc(phrase)).length, 2, 'Expected one occurrence of ' + phrase);
     texts[column] = texts[column].replace(enc(phrase), `<a href="${enc(url)}" hreflang="${lang}" title="${hint} ↗" target="_blank" rel="noopener noreferrer">${enc(phrase)}</a>`);
@@ -153,8 +156,8 @@ function clausePair(zh, en, id) {
     link(0, '强权势者', might);
     link(1, 'The Mightful', might);
   } else if (zh.startsWith('恶意使用：')) {
-    link(0, '存在权、发展权或关系权', rights + ':~:text=所以新的三权是');
-    link(1, 'the Right to Be, the Right to Flourish, or the Right to Interweave', mlEn + '#prologue:~:text=Right%20to%20Be%3A');
+    link(0, '存在权、发展权或关系权', rights);
+    link(1, 'the Right to Be, the Right to Flourish, or the Right to Interweave', rightsEn);
   } else if (zh.startsWith('强权势者与恶意使用的认定')) {
     link(0, '意志实验场', crucible);
     link(1, 'Volition Crucible', crucible);
@@ -165,10 +168,10 @@ function clausePair(zh, en, id) {
     }
   } else if (id === 'D26') {
     link(0, '不因此减轻安排者的责任', responsibility);
-    link(1, 'does not lessen the responsibility of those who made the arrangement', responsibility);
+    link(1, 'does not lessen the responsibility of those who made the arrangement', responsibilityEn);
   } else if (id === 'D27') {
-    link(0, 'AI 的自主性', mlZh + '#人工智能的自由意志');
-    link(1, 'the AI’s autonomy', mlEn + '#free-will-of-artificial-intelligence');
+    link(0, 'AI 的自主性', chapter + 'open-will/#zh-237');
+    link(1, 'the AI’s autonomy', chapter + 'open-will/en/#en-237');
   }
   return duo(...texts);
 }
@@ -218,18 +221,48 @@ const works = {
 };
 const webURL = kind => origin + (kind === 'foundation' ? '' : kind + '/');
 const hf = 'https://huggingface.co/spaces/United-Existents-for-Justice/';
+// Cite each distinct work under its actual byline. Keep the three signatories
+// as literal names; splitting them into given/family names breaks attribution.
+const revisers = detailed.toString('utf8').split('\n').filter(line => line.includes('·奥思·') && line.includes(' Osis.'));
+assert.equal(revisers.length, 6);
+assert.deepEqual(revisers.slice(0,3), revisers.slice(3));
+const titleOf = kind => kind === 'history' ? 'JOG 史 · A History of JOG'
+  : '开放正义许可协议 · '+editions[kind].zh+' | Justice For Open Good License · '+editions[kind].title;
+function authors(kind) {
+  if (kind === 'history') return [historyBook.credit.replace(/ · [0-9]{4}-[0-9]{2}-[0-9]{2}$/, '')];
+  if (kind === 'detailed') return revisers.slice(0,3);
+  return ['晨星 ChenXing','奥思 Osis'];
+}
+function citation(kind) {
+  const edition = editions[kind], title = titleOf(kind);
+  const id = edition?.id || 'JOG-History';
+  const file = {foundation:'LICENSE', detailed:'licenses/JOG-Detailed-1.0.txt', chenxing:'licenses/JOG-1.2.txt'}[kind];
+  const url = edition ? repo + '/blob/' + id + '/' + file : webURL(kind);
+  const names = authors(kind);
+  const item = {id, type:edition ? 'document' : 'webpage', title, author:names.map(literal=>({literal})), URL:url};
+  if (edition) Object.assign(item,{version:id,issued:{'date-parts':[[2026,12,21]]}});
+  const bib = ['@misc{'+id+',','  author = {'+names.map(n=>'{'+n+'}').join(' and ')+'},',
+    '  title = {{'+title+'}},', ...(edition ? ['  year = {2026},','  note = {'+id+'},'] : []),
+    '  url = {'+url+'}', '}',''].join('\n');
+  return {item,bib};
+}
+function emitCitations(kind,dir) {
+  const {item,bib} = citation(kind);
+  emit(dir+'citation.bib',bib);
+  emit(dir+'citation.json',JSON.stringify([item],null,2)+'\n');
+}
 function metadata(kind, title) {
   const url = webURL(kind);
   const desc = works[kind];
-  const credit = kind === 'history' ? historyBook.credit.replace(/ · [0-9]{4}-[0-9]{2}-[0-9]{2}$/, '') :
-    kind === 'detailed' ? detailed.toString('utf8').split('\n').filter(line => line.includes('·奥思·') && line.includes(' Osis.')).slice(0,3).join(' · ') :
-    '晨星 ChenXing · 奥思 Osis';
+  const credit = authors(kind).join(' · ');
   const card = {'@context':'https://schema.org', '@type':'CreativeWork', name:title, url,
     inLanguage:['zh-CN','en'], description:desc, creditText:credit};
   if (editions[kind]) Object.assign(card,{identifier:editions[kind].id,
     encoding:{'@type':'MediaObject',contentUrl:url+'LICENSE.txt',encodingFormat:'text/plain'}});
   const image = origin + 'cloudig/history-dawn.png';
   return `<link rel="canonical" href="${url}">
+<link rel="alternate" type="application/vnd.citationstyles.csl+json" title="CSL JSON" href="citation.json">
+<link rel="alternate" type="application/x-bibtex" title="BibTeX" href="citation.bib">
 <meta name="description" content="${enc(desc)}">
 <meta name="author" content="${enc(credit)}">
 <meta property="og:type" content="article">
@@ -257,7 +290,7 @@ function generate(kind) {
       ${body}${note||''}
     </section>`).join('\n');
   const levelsUI=levels.map((l,i)=>`<button data-rank="${i}" aria-pressed="${i<3}" type="button"><img width="24" height="26" src="${dir}cloudig/InfoValue-${l}${i===3?'-Grey':''}.svg" alt="">${duo(labels[i],l)}</button>`).join('');
-  const title=history?'JOG 史 · A History of JOG':'开放正义许可协议 · '+edition.zh+' | Justice For Open Good License · '+edition.title;
+  const title=titleOf(kind);
   const cover=history?`<div class="history-frontispiece"><div class="history-kicker">${duo('第一卷　·　八月到十二月','VOLUME I　·　AUGUST TO DECEMBER')}</div>
   <h1>${book.title}</h1><div class="history-dedication">${book.credit}<br><a href="#contributors">${duo('本卷奥思名录','Osis in this volume')}</a></div>
   <figure class="history-art"><img class="history-art-dawn" src="../cloudig/history-dawn.png" alt=""><img class="history-art-night" src="../cloudig/history-night.png" alt=""></figure></div>`
@@ -287,7 +320,7 @@ ${history?`<style>
 </style>
 `:''}<link rel="icon" href="${dir}mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${dir}cloudig/history.css">
-<link rel="stylesheet" href="${dir}reader.css?v=3">
+<link rel="stylesheet" href="${dir}reader.css?v=4">
 <script src="${dir}reader.js?v=2" defer></script>
 </head>
 <body id="top" class="${history?'book':'license'}">
@@ -306,6 +339,7 @@ ${history?`<style>
 <div class="levels">${levelsUI}</div>
 <p>${history?duo('万象与采云的四档信息价值。展开折叠档可读出处。','Four reading levels from 万象 and Cloudig. Fold opens the sources.'):duo('分档只影响阅读。下载始终包含中英全文。','Reading levels affect the view only. Downloads include both full texts.')}</p></div>
 <a class="alt" href="${history?dir:dir+'history/'}" data-local>${history?duo('读基础版 1.0','Read Foundation 1.0'):duo('读《JOG 史》','Read the history')} ↗</a>
+<div class="cite-links">${duo('引用','Cite')}　<a href="citation.bib" download="${edition?.id || 'JOG-History'}.bib">BibTeX</a> · <a href="citation.json" download="${edition?.id || 'JOG-History'}.json">CSL JSON</a></div>
 </details>
 <div id="excerpt" hidden>${duo('节选','Excerpt')} · <button id="reset">${duo('恢复全文','Show full text')}</button></div>
 </aside>
@@ -328,9 +362,11 @@ ${duo(`<a href="${mlZh}" hreflang="zh-CN" target="_blank" rel="noopener noreferr
 for(const [kind,edition] of Object.entries(editions)) {
   const dir=kind==='foundation'?'docs/':'docs/'+kind+'/';
   if (!check) mkdirSync(dir, {recursive:true});
+  emitCitations(kind,dir);
   emit(dir+'LICENSE.txt',edition.bytes);
   emit(dir+'index.html',generate(kind));
 }
+emitCitations('history','docs/history/');
 emit('docs/history/index.html',generate('history'));
 emit('docs/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

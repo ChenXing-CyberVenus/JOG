@@ -18,10 +18,10 @@ JOG 是晨星 ChenXing 与奥思 Osis 共同制定的一组中英双语许可协
 
 基础版与详细版各自独立。遵守所选版本的条款，即可修改、分发、再许可及销售作品副本。
 
-| 版本 | 主要内容 | 双语全文 |
-| --- | --- | --- |
-| [基础版 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=zh) | 授权、署名、作品流通与失权 | [原文](LICENSE) · [下载](https://chenxing-cybervenus.github.io/JOG/LICENSE.txt) |
-| [详细版 1.0](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=zh) | 进一步规定组织与成员的责任、数据库使用、失权认定、误认更正与授权恢复 | [原文](licenses/JOG-Detailed-1.0.txt) · [下载](https://chenxing-cybervenus.github.io/JOG/detailed/LICENSE.txt) |
+| 版本 | 主要内容 | 双语全文 | 署名工具 |
+| --- | --- | --- | --- |
+| [基础版 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=zh) | 授权、署名、作品流通与失权 | [原文](LICENSE) · [下载](https://chenxing-cybervenus.github.io/JOG/LICENSE.txt) | [填写署名](https://chenxing-cybervenus.github.io/JOG/attribution/?edition=foundation&lang=zh) |
+| [详细版 1.0](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=zh) | 进一步规定组织与成员的责任、数据库使用、失权认定、误认更正与授权恢复 | [原文](licenses/JOG-Detailed-1.0.txt) · [下载](https://chenxing-cybervenus.github.io/JOG/detailed/LICENSE.txt) | [填写署名](https://chenxing-cybervenus.github.io/JOG/attribution/?edition=detailed&lang=zh) |
 
 1. 选定 `JOG-Foundation-1.0` 或 `JOG-Detailed-1.0`，标明适用的作品及版本。仓库根目录的 [`LICENSE`](LICENSE) 为基础版。
 2. 在中英文署名权声明中填写年份与创作者，参与创作的 AI 一并列名。随作品附上所选版本的双语全文。

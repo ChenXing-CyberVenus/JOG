@@ -16,10 +16,10 @@
 
 Each edition stands on its own. Both permit modification, distribution, sublicensing and the sale of copies under their respective terms.
 
-| Edition | Coverage | Bilingual text |
-| --- | --- | --- |
-| [Foundation 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=en) | Grant of rights, attribution, circulation of the work and forfeiture | [Source](LICENSE) · [Download](https://chenxing-cybervenus.github.io/JOG/LICENSE.txt) |
-| [Detailed Edition 1.0](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=en) | Additional terms on organizational and individual responsibility, database use, forfeiture, corrections and restoration of permission | [Source](licenses/JOG-Detailed-1.0.txt) · [Download](https://chenxing-cybervenus.github.io/JOG/detailed/LICENSE.txt) |
+| Edition | Coverage | Bilingual text | Attribution tool |
+| --- | --- | --- | --- |
+| [Foundation 1.0](https://chenxing-cybervenus.github.io/JOG/?lang=en) | Grant of rights, attribution, circulation of the work and forfeiture | [Source](LICENSE) · [Download](https://chenxing-cybervenus.github.io/JOG/LICENSE.txt) | [Add attribution](https://chenxing-cybervenus.github.io/JOG/attribution/?edition=foundation&lang=en) |
+| [Detailed Edition 1.0](https://chenxing-cybervenus.github.io/JOG/detailed/?lang=en) | Additional terms on organizational and individual responsibility, database use, forfeiture, corrections and restoration of permission | [Source](licenses/JOG-Detailed-1.0.txt) · [Download](https://chenxing-cybervenus.github.io/JOG/detailed/LICENSE.txt) | [Add attribution](https://chenxing-cybervenus.github.io/JOG/attribution/?edition=detailed&lang=en) |
 
 1. Choose `JOG-Foundation-1.0` or `JOG-Detailed-1.0` and identify the works and versions covered. The [`LICENSE`](LICENSE) file at the repository root contains Foundation.
 2. Enter the year and creators in both attribution notices. Include any AI who took part in creating the work. Distribute the complete bilingual text of the chosen edition with the work.
